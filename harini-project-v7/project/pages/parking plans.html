@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parking Plans by Vehicle Type | SPOTLY Storage Facilities</title>
+  <meta name="description" content="Explore custom-dimensioned parking bays and storage plans for compact sedans, full SUVs, electric vehicles, exotic supercars, RVs, and boats.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- SPOTLY shared header (262 design) - built by assets/js/header.js -->
+  <header id="sp-header"></header>
+
+  <main id="mainContent">
+
+    <!-- =====================================================================
+         SECTION 1: PLANS HERO
+         ===================================================================== -->
+    <section class="pb-banner" id="plansHeroSection" aria-label="Parking plans">
+
+        <div class="pb-bg" aria-hidden="true">
+            <i class="pb-blob pb-blob-1"></i><i class="pb-blob pb-blob-2"></i>
+            <div class="pb-grid"></div>
+            <img class="pb-skyline" src="../assets/images/skyline.png" alt="">
+            <div class="pb-word">PLANS</div>
+            <div class="pb-dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="pb-wrap">
+            <div class="pb-copy">
+                <nav class="pb-crumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">Parking Plans</span>
+                </nav>
+                <span class="pb-eyebrow">Custom Bay Dimensions</span>
+                <h1 class="pb-title">
+                    <span class="pb-w" style="--i:0">Parking</span>
+                    <span class="pb-w" style="--i:1">Plans</span>
+                    <span class="pb-w" style="--i:2">Engineered</span>
+                    <span class="pb-w" style="--i:3">by</span>
+                    <span class="pb-w pb-gradient" style="--i:4">Vehicle</span>
+                    <span class="pb-w pb-gradient" style="--i:5">Class</span>
+                </h1>
+                <p class="pb-lead">
+                    One size does not fit all. SPOTLY provides dedicated spaces with clearance heights, widths, and utility connections optimized for every vehicle in your fleet.
+                </p>
+                <div class="pb-cta">
+                    <a href="#vehicleGridSection" class="pb-btn pb-btn--primary">Browse 6 Vehicle Classes <svg class="pb-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    <a href="pricing.html" class="pb-btn pb-btn--ghost">Calculate Rates</a>
+                </div>
+            </div>
+
+            <div class="pb-stage" data-pb-stage="plans" aria-hidden="true"></div>
+        </div>
+<!-- animated road: car, truck, scooter and cycle
+             EDIT: replace each dummy image URL below with your own.
+             If a URL fails to load, a built-in placeholder is shown instead. -->
+        
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: 6-VEHICLE CLASS CATEGORY GRID
+         ===================================================================== -->
+    <section class="site-section" id="vehicleGridSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">All Vehicle Classes</span>
+          <h2 class="section-title">Select Your Vehicle Category</h2>
+          <p class="section-subtitle">
+            Every spot features barrier-free entry, 24/7 video security, and high-visibility digital bay displays.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Class 1: Sedan / Compact -->
+          <div class="feature-card">
+            <img src="../assets/images/parking plan1.avif"data-remote')" alt="Sedan Parking Bay" style="height:190px; border-radius:12px; margin-bottom:18px; object-fit:cover;">
+            <span class="badge badge-orange" style="margin-bottom:10px; width:fit-content;">Standard Class</span>
+            <h3>Car &amp; Sedan Parking</h3>
+            <p style="font-size:0.92rem; margin-bottom:14px;">Generous 8.5ft width prevents door dings. Located near elevator banks for quick commuter transit.</p>
+            <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center;">
+              <strong>From $160 / mo</strong>
+              <a href="user-dashboard.html" class="btn btn-sm btn-outline">Reserve Bay →</a>
+            </div>
+          </div>
+
+          <!-- Class 2: Full SUV & Truck -->
+          <div class="feature-card">
+            <img src="../assets/images/parking plan2.avif"data-remote')" alt="Full SUV Parking Bay" style="height:190px; border-radius:12px; margin-bottom:18px; object-fit:cover;">
+            <span class="badge badge-emerald" style="margin-bottom:10px; width:fit-content;">Wide Bay</span>
+            <h3>Full-Size SUV & Truck</h3>
+            <p style="font-size:0.92rem; margin-bottom:14px;">10ft extra-wide bays with 7.4ft ceiling clearance. Ample turning radius and heavy-duty reinforced asphalt.</p>
+            <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center;">
+              <strong>From $210 / mo</strong>
+              <a href="user-dashboard.html" class="btn btn-sm btn-outline">Reserve Bay →</a>
+            </div>
+          </div>
+
+          <!-- Class 3: EV Fast Charge Bay -->
+          <div class="feature-card">
+            <img src="../assets/images/parking plan3.avif"data-remote')" alt="Electric vehicle charging bay" style="height:190px; border-radius:12px; margin-bottom:18px; object-fit:cover;">
+            <span class="badge badge-ruby" style="margin-bottom:10px; width:fit-content;">Clean Energy</span>
+            <h3>EV Parking &amp; Charging Bays</h3>
+            <p style="font-size:0.92rem; margin-bottom:14px;">Integrated CCS and NACS 250kW DC chargers with automated plug-in power tracking in your dashboard.</p>
+            <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center;">
+              <strong>From $240 / mo</strong>
+              <a href="user-dashboard.html" class="btn btn-sm btn-outline">Reserve Bay →</a>
+            </div>
+          </div>
+
+          <!-- Class 4: Luxury & Exotic -->
+          <div class="feature-card">
+            <img src="../assets/images/parking plan4.jpg"data-remote')" alt="Exotic supercar in vault" style="height:190px; border-radius:12px; margin-bottom:18px; object-fit:cover;">
+            <span class="badge badge-orange" style="margin-bottom:10px; width:fit-content;">Museum Grade</span>
+            <h3>Exotic & Classic Vaults</h3>
+            <p style="font-size:0.92rem; margin-bottom:14px;">Climate & humidity-controlled subterranean suites with CTEK trickle tender and soft car covers.</p>
+            <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center;">
+              <strong>From $490 / mo</strong>
+              <a href="home-2.html" class="btn btn-sm btn-outline">View Vault →</a>
+            </div>
+          </div>
+
+          <!-- Class 5: RV & Motorhome -->
+          <div class="feature-card">
+            <img src="../assets/images/parking plan5.jpg"data-remote')" alt="RV and Motorhome storage" style="height:190px; border-radius:12px; margin-bottom:18px; object-fit:cover;">
+            <span class="badge badge-emerald" style="margin-bottom:10px; width:fit-content;">Heavy Vehicle</span>
+            <h3>RV & Motorhome Storage</h3>
+            <p style="font-size:0.92rem; margin-bottom:14px;">45ft pull-through covered bays, 14ft clearance, 50-amp power shore hookups, and on-site dump stations.</p>
+            <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center;">
+              <strong>From $320 / mo</strong>
+              <a href="user-dashboard.html" class="btn btn-sm btn-outline">Reserve Bay →</a>
+            </div>
+          </div>
+
+          <!-- Class 6: Boat & Trailer -->
+          <div class="feature-card">
+            <img src="../assets/images/parking plan6.jpg"data-remote')" alt="Boat and watercraft storage" style="height:190px; border-radius:12px; margin-bottom:18px; object-fit:cover;">
+            <span class="badge badge-ruby" style="margin-bottom:10px; width:fit-content;">Marine & Trailer</span>
+            <h3>Boat & Watercraft Pods</h3>
+            <p style="font-size:0.92rem; margin-bottom:14px;">Enclosed dry-stack or covered ground bays with high-pressure freshwater washdown and trailer hitch locks.</p>
+            <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--border-light); display:flex; justify-content:space-between; align-items:center;">
+              <strong>From $280 / mo</strong>
+              <a href="user-dashboard.html" class="btn btn-sm btn-outline">Reserve Bay →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: PLAN COMPARISON MATRIX
+         ===================================================================== -->
+    <section class="site-section" id="comparisonSection">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Specifications</span>
+          <h2 class="section-title">Clearance & Utility Matrix</h2>
+          <p class="section-subtitle">
+            Compare dimensions, clearance allowances, and electrical availability across all plans.
+          </p>
+        </div>
+
+        <div style="overflow-x:auto; background:var(--bg-surface); border-radius:var(--radius-xl); border:1px solid var(--border-light); box-shadow:var(--card-shadow); padding:20px;">
+          <table style="width:100%; border-collapse:collapse; min-width:700px; text-align:left;">
+            <thead>
+              <tr style="border-bottom:2px solid var(--border-light);">
+                <th style="padding:16px;">Vehicle Plan</th>
+                <th style="padding:16px;">Bay Width</th>
+                <th style="padding:16px;">Height Clearance</th>
+                <th style="padding:16px;">Power / Charging</th>
+                <th style="padding:16px;">Security Tier</th>
+                <th style="padding:16px;">Monthly Rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border-light);">
+                <td style="padding:16px;"><strong>Compact / Sedan</strong></td>
+                <td style="padding:16px;">8.5 ft</td>
+                <td style="padding:16px;">7.0 ft</td>
+                <td style="padding:16px;">110V Standard</td>
+                <td style="padding:16px;"><span class="badge badge-emerald">ANPR + CCTV</span></td>
+                <td style="padding:16px;">$160 / mo</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-light);">
+                <td style="padding:16px;"><strong>Full SUV & Truck</strong></td>
+                <td style="padding:16px;">10.0 ft</td>
+                <td style="padding:16px;">7.4 ft</td>
+                <td style="padding:16px;">110V Standard</td>
+                <td style="padding:16px;"><span class="badge badge-emerald">ANPR + CCTV</span></td>
+                <td style="padding:16px;">$210 / mo</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-light);">
+                <td style="padding:16px;"><strong>EV Fast Charging Bay</strong></td>
+                <td style="padding:16px;">9.5 ft</td>
+                <td style="padding:16px;">7.2 ft</td>
+                <td style="padding:16px;">250 kW DC Fast</td>
+                <td style="padding:16px;"><span class="badge badge-orange">Smart Power Monitor</span></td>
+                <td style="padding:16px;">$240 / mo</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-light);">
+                <td style="padding:16px;"><strong>Luxury & Exotic Vault</strong></td>
+                <td style="padding:16px;">11.5 ft</td>
+                <td style="padding:16px;">8.0 ft</td>
+                <td style="padding:16px;">CTEK Trickle Tender</td>
+                <td style="padding:16px;"><span class="badge badge-ruby">Biometric Vault</span></td>
+                <td style="padding:16px;">$490 / mo</td>
+              </tr>
+              <tr>
+                <td style="padding:16px;"><strong>RV & Motorhome</strong></td>
+                <td style="padding:16px;">12.0 ft</td>
+                <td style="padding:16px;">14.0 ft</td>
+                <td style="padding:16px;">50-Amp Dedicated Hookup</td>
+                <td style="padding:16px;"><span class="badge badge-emerald">Gated Perimeter</span></td>
+                <td style="padding:16px;">$320 / mo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: CONCIERGE ADD-ON SERVICES
+         ===================================================================== -->
+    <section class="site-section" id="addonsSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Convenience Upgrades</span>
+          <h2 class="section-title">On-Demand Concierge Care Add-Ons</h2>
+          <p class="section-subtitle">
+            Customize your reservation with premium vehicle services delivered directly to your parked bay.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <div class="feature-card">
+            <h4>Hand Wash & Detail</h4>
+            <p style="font-size:0.88rem;">Scratch-free exterior hand wash, tire dressing, and interior vacuum while parked.</p>
+            <strong style="color:var(--primary-orange); margin-top:auto;">+$45.00</strong>
+          </div>
+
+          <div class="feature-card">
+            <h4>EV Full Top-Up</h4>
+            <p style="font-size:0.88rem;">Return to an 80% or 100% full battery pack with pre-conditioned cabin temp.</p>
+            <strong style="color:var(--primary-orange); margin-top:auto;">+$18.00</strong>
+          </div>
+
+          <div class="feature-card">
+            <h4>Tire Pressure & Nitrogen</h4>
+            <p style="font-size:0.88rem;">Maintain optimal fuel economy with laser pressure check and pure nitrogen fill.</p>
+            <strong style="color:var(--primary-orange); margin-top:auto;">+$15.00</strong>
+          </div>
+
+          <div class="feature-card">
+            <h4>Battery Booster Care</h4>
+            <p style="font-size:0.88rem;">Emergency jump start readiness and 12V terminal clean if left idle for extended weeks.</p>
+            <strong style="color:var(--primary-orange); margin-top:auto;">+$12.00</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: ENTERPRISE & FLEET STORAGE
+         ===================================================================== -->
+    <section class="site-section" id="enterpriseSection">
+      <div class="section-container">
+        <div class="grid-2">
+          <div>
+            <span class="section-tag">Commercial Logistics</span>
+            <h2 class="section-title">Fleet Storage & Shared Vehicle Hubs</h2>
+            <p style="margin-bottom:20px;">
+              Manage from 5 to 100+ commercial vehicles with central billing, customizable ANPR access lists, driver shift handoff gates, and consolidated invoicing.
+            </p>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:10px; margin-bottom:25px;">
+              <li><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <strong>Multi-Vehicle Dashboards:</strong> Track live bay assignments per vehicle.</li>
+              <li><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <strong>Driver Shift Passes:</strong> Digital QR codes assigned per employee.</li>
+              <li><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <strong>Fleet Volume Pricing:</strong> Tiered discounts starting at 10 spaces.</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Request Corporate Fleet Proposal →</a>
+          </div>
+          <div>
+            <img src="../assets/images/parking.jpg"data-remote')" alt="Fleet of commercial vans" style="border-radius:var(--radius-xl); box-shadow:var(--card-shadow); border:1px solid var(--border-light);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: VEHICLE STORAGE PREPARATION GUIDE & FAQ
+         ===================================================================== -->
+    <section class="site-section" id="prepFaqSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Storage Best Practices</span>
+          <h2 class="section-title">Preparing Your Vehicle for Storage</h2>
+          <p class="section-subtitle">
+            Follow our certified checklist to protect mechanical components during seasonal or multi-month storage.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-card">
+            <span class="badge badge-orange" style="width:fit-content; margin-bottom:10px;">Step 1</span>
+            <h4>Fuel Tank & Fluids</h4>
+            <p style="font-size:0.9rem;">Fill tank to 95% with premium fuel and add fuel stabilizer to prevent condensation in the fuel tank and lines.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="badge badge-emerald" style="width:fit-content; margin-bottom:10px;">Step 2</span>
+            <h4>Tire Inflation Protocol</h4>
+            <p style="font-size:0.9rem;">Overinflate tires slightly by 3-5 PSI to prevent flat-spotting, or select our nitrogen roller cycling service.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="badge badge-ruby" style="width:fit-content; margin-bottom:10px;">Step 3</span>
+            <h4>Battery Maintenance</h4>
+            <p style="font-size:0.9rem;">Connect your 12V or high-voltage battery to our pre-wired CTEK smart tender units for micro-pulse trickle health.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: CUSTOM PLAN ESTIMATOR & BOOKING CTA
+         ===================================================================== -->
+    <section class="site-section" id="plansCtaSection" style="background:linear-gradient(135deg, #1C1C1C 0%, #2e2e2e 100%); color:#ffffff;">
+      <div class="section-container" style="text-align:center; max-width:820px;">
+        <span class="badge badge-orange" style="margin-bottom:16px;">Guaranteed Bay Allocation</span>
+        <h2 style="font-size:2.8rem; color:#ffffff; margin-bottom:18px;">
+          Find the Perfect Bay for Your Vehicle Today
+        </h2>
+        <p style="color:#a6a6a6; font-size:1.1rem; margin-bottom:30px;">
+          Lock in your reserved space with flexible month-to-month terms, free cancellation up to 24 hours prior, and instant ANPR gate pass activation.
+        </p>
+        <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+          <a href="user-dashboard.html" class="btn btn-primary btn-lg">Reserve Your Bay in Dashboard →</a>
+          <a href="pricing.html" class="btn btn-secondary btn-lg" style="background:rgba(255,255,255,0.08); color:#ffffff; border-color:rgba(255,255,255,0.15);">View Pricing Calculator</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Universal Auth Modal -->
+  <div class="modal-overlay" id="authModalOverlay">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="authModalClose"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div style="padding:36px 30px;">
+        <div style="text-align:center; margin-bottom:20px;">
+          <h3>Sign In to SPOTLY</h3>
+        </div>
+        <form id="loginForm">
+          <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-control" required value="customer@spotly.com"></div>
+          <div class="form-group"><label class="form-label">Password</label><input type="password" class="form-control" required value="spotly2026"></div>
+          <button type="submit" class="btn btn-primary" style="width:100%; margin-top:14px;">Sign In →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

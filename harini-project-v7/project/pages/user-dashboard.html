@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A"><meta name="description" content="SPOTLY — secure parking lot and vehicle storage facility with online reservations.">
+<title>Customer Dashboard | SPOTLY</title>
+<script>try{var t=localStorage.getItem('spotly_theme')||'dark',l=localStorage.getItem('spotly-lang')||'en';document.documentElement.dataset.theme=t;document.documentElement.lang=l;document.documentElement.dir=l==='en'?'ltr':'rtl'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&family=Heebo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body data-page="dashboard">
+<div class="scrim" id="scrim"></div>
+<div class="dash" data-role="customer"><aside class="side" aria-label="Dashboard navigation"><a href="index.html" class="logo" aria-label="SPOTLY home"><span class="logo-i"><i class="fa-solid fa-square-parking"></i></span><span class="logo-t">SPOT<b>LY</b></span></a><div class="side-t">My Account</div><a href="#overview" class="side-l" data-view="overview"><i class="fa-solid fa-gauge-high"></i>Overview</a><a href="#reserve" class="side-l" data-view="reserve"><i class="fa-solid fa-square-parking"></i>Reserve Slot</a><a href="#passes" class="side-l" data-view="passes"><i class="fa-solid fa-id-card-clip"></i>Monthly Passes</a><a href="#payments" class="side-l" data-view="payments"><i class="fa-solid fa-clock-rotate-left"></i>Payment History</a><a href="#receipts" class="side-l" data-view="receipts"><i class="fa-solid fa-file-invoice-dollar"></i>Receipts</a><div class="side-t">Shortcuts</div>
+<a class="side-l" href="admin-dashboard.html"><i class="fa-solid fa-user-shield"></i>Admin Panel</a><a class="side-l" href="index.html"><i class="fa-solid fa-house"></i>Website</a>
+<div class="side-card"><i class="fa-solid fa-headset" style="color:var(--ac);font-size:20px"></i><b>Need help?</b><p>Our team is online 24/7.</p><a href="mailto:hello@spotly.com" class="btn btn-p btn-sm btn-block">Contact support</a></div></aside><div class="main"><header class="top"><button class="ic-btn side-tg" aria-label="Open menu"><i class="fa-solid fa-bars-staggered"></i></button><h2 id="view-title">Overview</h2>
+<div class="search inp-ic"><i class="fa-solid fa-magnifying-glass"></i><input class="inp" placeholder="Search…" aria-label="Search"></div><div class="top-act"><div class="dd"><button class="dd-t ic-btn" aria-label="Language" aria-expanded="false"><i class="fa-solid fa-globe"></i></button><div class="dd-m end"><button data-lang="en">English</button><button data-lang="ar">العربية (RTL)</button><button data-lang="he">עברית (RTL)</button></div></div><button class="ic-btn th-btn" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button><div class="dd"><button class="dd-t ic-btn" aria-label="Notifications" aria-expanded="false"><i class="fa-regular fa-bell"></i><span class="dot"></span></button><div class="dd-m end" style="min-width:300px"><div class="who"><b>Notifications</b></div>
+<a href="#"><i class="fa-solid fa-circle-check"></i><span>Reservation BK-2041 confirmed</span></a><a href="#"><i class="fa-solid fa-triangle-exclamation"></i><span>Monthly pass renews in 5 days</span></a><a href="#"><i class="fa-solid fa-receipt"></i><span>Receipt PY-8841 is ready</span></a></div></div><div class="dd"><button class="dd-t u-btn" aria-expanded="false" aria-label="Account menu"><span class="avatar" data-user-ini>G</span><span><span data-user-name>Guest</span><small data-user-role>Not signed in</small></span><i class="fa-solid fa-chevron-down" style="font-size:10px"></i></button>
+<div class="dd-m end"><div class="who"><b data-user-name>Guest</b><span data-user-role></span></div><hr><a href="user-dashboard.html"><i class="fa-solid fa-gauge-high"></i>Customer Dashboard</a><a href="admin-dashboard.html"><i class="fa-solid fa-user-shield"></i>Admin Dashboard</a><a href="index.html"><i class="fa-solid fa-house"></i>Back to website</a><hr>
+<a href="login.html" data-signed-out><i class="fa-solid fa-right-to-bracket"></i>Sign in</a><button data-logout data-signed-in hidden><i class="fa-solid fa-right-from-bracket"></i>Sign out</button></div></div></div></header><section class="view" id="v-overview"><div class="v-head"><div><h1>Welcome back, <span data-user-name>Guest</span> </h1><p>Manage reservations for bicycles, scooters, motorcycles, cars, EVs, vans, buses, trucks and other eligible vehicles.</p></div><button class="btn btn-p" data-view="reserve"><i class="fa-solid fa-plus"></i> New Reservation</button></div>
+<div class="kpis"><div class="kpi"><div class="ico"><i class="fa-solid fa-calendar-check"></i></div><b id=k-res>0</b><span>Upcoming reservations</span></div><div class="kpi"><div class="ico"><i class="fa-solid fa-id-card-clip"></i></div><b id=k-pass>0</b><span>Active passes</span></div><div class="kpi"><div class="ico"><i class="fa-solid fa-wallet"></i></div><em class=up>+12%</em><b id=k-spent>$0</b><span>Total paid</span></div><div class="kpi"><div class="ico"><i class="fa-solid fa-clock"></i></div><b id=k-hrs>0</b><span>Hours parked</span></div></div>
+<div class="d-grid"><div class="panel"><h3>Weekly parking hours</h3><p class="sub">Your usage over the last 7 days</p><svg class="chart" id="c-usage" role="img" aria-label="Weekly parking hours chart"></svg></div><div class="panel"><h3>Active pass</h3><p class="sub">Your current monthly pass</p><div id="pass-prev"></div><button class="btn btn-o btn-sm btn-block" style="margin-top:18px" data-view="passes">Manage passes</button></div></div>
+<div class="panel"><h3>Recent reservations</h3><p class="sub">Your latest bookings</p><div id="up-list"></div></div></section>
+<section class="view" id="v-reserve"><div class="v-head"><div><h1>Reserve a slot</h1><p>Choose location, vehicle and an available bay.</p></div></div>
+<div class="d-grid" style="grid-template-columns:1.4fr 1fr"><div class="panel"><h3>Select a bay</h3><p class="sub">Level A · tap a free slot</p><div class="slots" id="slot-grid"></div><div class="legend"><span><i style="background:rgba(47,197,138,.4)"></i>Free</span><span><i style="background:var(--ac)"></i>Selected</span><span><i style="background:rgba(128,128,128,.4)"></i>Taken</span></div></div>
+<form class="panel" id="res-form"><h3>Reservation details</h3><p class="sub">Review and confirm</p><div class="fld"><label>Location</label><select class="inp" name="zone"><option>Downtown Hub</option><option>Airport Plaza</option><option>Harbor Park</option><option>Business Park</option><option>Vault Storage</option><option>Riverside Moto</option></select></div><div class="row2"><div class="fld"><label>Vehicle</label><select class="inp" name="vehicle"><option>Car</option><option>Bike</option><option>SUV</option><option>EV</option><option>Truck</option></select></div><div class="fld"><label>Date</label><input class="inp" type="date" name="date" required></div></div>
+<div class="row2"><div class="fld"><label>Start time</label><input class="inp" type="time" name="time" value="09:00"></div><div class="fld"><label>Hours</label><input class="inp" type="number" name="hrs" min="1" max="720" value="4"></div></div><div id="sum" style="margin:6px 0 18px"></div><button class="btn btn-p btn-block" type="submit"><i class="fa-solid fa-lock"></i> Confirm &amp; pay</button></form></div></section>
+<section class="view" id="v-passes"><div class="v-head"><div><h1>Monthly passes</h1><p>Renew, pause or cancel your passes.</p></div><button class="btn btn-p" id="new-pass"><i class="fa-solid fa-plus"></i> Buy new pass</button></div><div class="g g2" id="passes"></div></section>
+<section class="view" id="v-payments"><div class="v-head"><div><h1>Payment history</h1><p>All your transactions in one place.</p></div></div><div class="tool"><div class="inp-ic" style="flex:1;max-width:320px"><i class="fa-solid fa-magnifying-glass"></i><input class="inp" id="pay-q" placeholder="Search payments…"></div></div>
+<div class="tbl-w"><table class="tbl"><thead><tr><th>ID</th><th>Date</th><th>Description</th><th>Method</th><th>Amount</th><th>Status</th><th>Receipt</th></tr></thead><tbody id="pay-body"></tbody></table></div></section>
+<section class="view" id="v-receipts"><div class="v-head"><div><h1>Receipts</h1><p>Download printable receipts for every paid transaction.</p></div></div><div class="panel" id="receipts"></div></section></div></div>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

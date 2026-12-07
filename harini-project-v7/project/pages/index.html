@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html data-theme="light" dir="ltr" lang="en">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SPOTLY | Smart Parking Lot &amp; Secure Vehicle Storage Facility</title>
+<meta content="SPOTLY offers next-generation smart parking and climate-controlled vehicle storage with 24/7 ANPR license recognition, EV charging, and guaranteed slots." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+<script defer="True" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script defer="True" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><style>
+:root{--pv-bg:#131313;--pv-bg-light:#1c1c1c;--pv-card:#242424;--pv-white:#fff;--pv-muted:#adadad;--pv-border:rgba(255,255,255,.10);--pv-orange:#f28b35;--pv-orange-light:#ffa45e;--pv-heading:'Laila',sans-serif;--pv-body:'Inter',sans-serif;--content-max:1180px}
+html[data-theme="light"] .lx-page{--text-primary:#1a1a1a;--text-muted:#666666}
+html[data-theme="light"] .lx-s{color:#1a1a1a}
+html[data-theme="light"] .lx-card,html[data-theme="light"] .lx-fleet-card,html[data-theme="light"] .lx-plan-card,html[data-theme="light"] .lx-review-card{background:#fff;color:#1a1a1a}
+@media(prefers-reduced-motion:reduce){.lx-page *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style><style>
+.lx-page{--pv-font:'Inter',sans-serif;--section-px:50px;--fs-btn:14px}
+.lx-page .pv-container{width:100%;max-width:calc(var(--content-max) + 2 * var(--section-px));margin:0 auto;padding-inline:var(--section-px)}
+.lx-page .pv-section-label{display:flex;align-items:center;gap:12px;color:var(--pv-orange);font-size:11px;font-weight:800;letter-spacing:2.2px}
+.lx-page .pv-section-title{margin-top:20px;font-family:var(--pv-heading);font-size:clamp(34px,4.3vw,54px);line-height:1.08;letter-spacing:-1.8px;font-weight:700;color:var(--pv-white)}
+.lx-page .sp-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 26px;border-radius:15px;border:1px solid transparent;font-family:var(--pv-font);font-size:var(--fs-btn);font-weight:600;line-height:1;white-space:nowrap;cursor:pointer;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,background .3s ease,border-color .3s ease}
+.lx-page .sp-btn--primary{color:#1b1209;background:linear-gradient(135deg,var(--pv-orange-light),var(--pv-orange) 60%,#de7119);box-shadow:0 14px 34px rgba(242,139,53,.25)}
+.lx-page .sp-btn--ghost{color:var(--pv-white);background:rgba(255,255,255,.05);border-color:var(--pv-border);backdrop-filter:blur(10px)}
+.lx-page .sp-btn:hover{transform:translateY(-3px)}
+html[data-theme="light"] .lx-page .pv-section-title{color:#1a1a1a}
+html[data-theme="light"] .lx-page .sp-btn--ghost{color:#1a1a1a;background:rgba(25, 25, 25,.04);border-color:rgba(25, 25, 25,.18)}
+@media(max-width:767px){.lx-page{--section-px:20px}.lx-page .pv-container{padding-inline:20px}}
+</style>    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+<!-- SPOTLY shared header (262 design) - built by assets/js/header.js -->
+<header id="sp-header"></header>
+<main id="mainContent">
+<!-- =====================================================================
+         HERO (Home Classic) - styles: assets/css/hero.css | behaviour: assets/js/hero.js
+         ===================================================================== -->
+<section aria-label="SPOTLY smart parking hero" class="hx" id="heroSection">
+<div aria-hidden="true" class="hx-bg">
+<div class="hx-grid"></div><div class="hx-glow"></div><div class="hx-scan"></div><canvas class="hx-dust"></canvas>
+</div>
+<div class="hx-wrap">
+<div class="hx-copy">
+<span class="hx-chip"><span class="hx-chip-p">P</span>Smart Parking • Secure Storage</span>
+<h1 aria-label="The Future of Parking and Storage." class="hx-title">
+<span class="hx-line"><span>The Future of</span></span>
+<span class="hx-line hx-acc"><span>Parking &amp;</span></span>
+<span class="hx-line hx-acc"><span>Storage.</span></span>
+</h1>
+<p class="hx-text">Secure, monitored parking and storage for every vehicle you own: cycle, scooter, bike, car, van, truck and lorry. Book a bay in minutes and access it any time.</p>
+<div class="hx-cta">
+<a class="hx-btn hx-btn--pri" href="user-dashboard.html">Find Your Space <svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="hx-btn hx-btn--ghost" href="pricing.html"><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"></path></svg>Browse Vehicles</a>
+</div>
+</div>
+<div class="hx-stage">
+<div aria-hidden="true" class="hx-rings"><i></i><i></i><i></i></div>
+<aside aria-label="Smart facility status" class="hx-card">
+<div class="hx-card-h">
+<span class="hx-card-ico"><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><path d="M3 21V9l9-5 9 5v12"></path><path d="M7 21v-7h10v7M7 17h10"></path></svg></span>
+<div><b>Smart Facility</b><small>Connected &amp; Live</small></div>
+</div>
+<ul>
+<li><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><rect height="12" rx="2" width="14" x="2" y="6"></rect><path d="M16 10l6-3v10l-6-3"></path></svg>CCTV Monitoring<em class="on"></em></li>
+<li><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3M16 7l3 3M14 9l2 2"></path></svg>Keyless Access<em class="on"></em></li>
+<li><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg>EV Charging<em class="ld"></em></li>
+<li><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"></path></svg>Smart Lighting<em class="ld"></em></li>
+</ul>
+</aside>
+<div aria-hidden="true" class="hx-streaks"><i></i><i></i><i></i></div>
+<div class="hx-veh-wrap">
+<img alt="Orange SUV parked in a SPOTLY bay" class="hx-veh flip" data-name="Car" src="../assets/images/car-classic-real.png"/>
+<img alt="Motorbike parking" class="hx-veh sm" data-name="Bike" src="../assets/images/bbike.png"/>
+<img alt="Scooter parking" class="hx-veh sm" data-name="Scooter" src="../assets/images/Scooter.png"/>
+<img alt="Bicycle parking" class="hx-veh sm" data-name="Cycle" src="../assets/images/Bicycle.png"/>
+<img alt="Van parking" class="hx-veh md" data-name="Van" src="../assets/images/Van.png"/>
+<img alt="Truck parking" class="hx-veh md" data-name="Truck" src="../assets/images/truck.svg"/>
+<img alt="Lorry parking" class="hx-veh md" data-name="Lorry" src="../assets/images/lorry.svg"/>
+<span aria-hidden="true" class="hx-beam"></span>
+</div>
+<div aria-label="Parking bays" class="hx-bays" role="group">
+<button type="button">A1</button><button type="button">A2</button><button class="on" type="button">A3</button><button type="button">A4</button>
+</div>
+<div aria-label="Choose a vehicle type" class="hx-chips" role="group">
+<button class="on" type="button">Car</button><button type="button">Bike</button><button type="button">Scooter</button><button type="button">Cycle</button><button type="button">Van</button><button type="button">Truck</button><button type="button">Lorry</button>
+</div>
+</div>
+<ul class="hx-stats">
+<li><span class="hx-st-ico"><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><rect height="16" rx="3" width="16" x="4" y="4"></rect><path d="M10 17V8h3a2.5 2.5 0 0 1 0 5h-3"></path></svg></span><div><span class="hx-st-n" data-count="10000" data-suffix="+">10,000+</span><b>Parking Bays</b><small>Covered, open and secured.</small></div></li>
+<li><span class="hx-st-ico"><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><path d="M3 16V6h11v10M14 9h4l3 3v4h-7"></path><circle cx="7" cy="17" r="2"></circle><circle cx="17" cy="17" r="2"></circle></svg></span><div><span class="hx-st-n" data-count="7">7</span><b>Vehicle Types</b><small>Cycle to lorry, all welcome.</small></div></li>
+<li><span class="hx-st-ico"><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"></path><path d="M12 3v18"></path></svg></span><div><span class="hx-st-n" data-count="99" data-suffix="%">99%</span><b>Secure Record</b><small>Monitored round the clock.</small></div></li>
+<li><span class="hx-st-ico"><svg aria-hidden="true" class="hx-i" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><div><span class="hx-st-n">24/7</span><b>Access</b><small>Your bay, any hour.</small></div></li>
+</ul>
+</div>
+</section>
+<!-- =====================================================================
+         SECTION 2: LIVE CAPACITY & QUICK SLOT FINDER
+         ===================================================================== -->
+<!-- =====================================================================
+         SECTION 3: MILITARY-GRADE SECURITY & SURVEILLANCE
+         ===================================================================== -->
+<!-- =====================================================================
+         SECTION 4: PARKING & STORAGE SOLUTIONS
+         ===================================================================== -->
+<!-- =====================================================================
+         SECTION 5: HOW SPOTLY WORKS (4-STEP INTERACTIVE WORKFLOW)
+         ===================================================================== -->
+<!-- =====================================================================
+         SECTION 6: VERIFIED TESTIMONIALS & TRUST ENDORSEMENTS
+         ===================================================================== -->
+<!-- =====================================================================
+         SECTION 7: MOBILE APP & 24/7 GUARANTEE CTA
+         ===================================================================== -->
+<div class="lx-page"><section aria-label="The Vehicle Storage Experience" class="lx-s lx-vault-s" id="vault">
+<div class="lx-in lx-vault-grid">
+<div class="lx-vault-copy lx-rv" style="--d:0">
+<div class="pv-section-label"><span></span>PRIVATE CLIENT SANCTUARY</div>
+<h2 class="pv-section-title">Complete parking and vehicle storage solutions.<br/><span>for every vehicle and every journey.</span></h2>
+<p class="lx-sub">Designed for everyday convenience and long-term peace of mind, our facilities combine clearly marked bays, controlled entry, CCTV coverage, lighting and flexible parking options.</p>
+<div class="lx-vault-cards">
+<div class="lx-vc-item">
+<span class="lx-vc-ico"><i class="fa-solid fa-temperature-arrow-down"></i></span>
+<div>
+<strong>Climate &amp; Humidity Shielding</strong>
+<p>Covered and indoor parking options help protect vehicles from sun, rain and dust during daily or extended stays.</p>
+</div>
+</div>
+<div class="lx-vc-item">
+<span class="lx-vc-ico"><i class="fa-solid fa-video"></i></span>
+<div>
+<strong>Personal 4K App Camera Stream</strong>
+<p>View facility access activity and manage your parking reservations through your SPOTLY account.</p>
+</div>
+</div>
+<div class="lx-vc-item">
+<span class="lx-vc-ico"><i class="fa-solid fa-bolt"></i></span>
+<div>
+<strong>Integrated Level 3 DC Supercharging</strong>
+<p>EV-ready spaces at selected locations provide convenient charging while your vehicle is parked.</p>
+</div>
+</div>
+<div class="lx-vc-item">
+<span class="lx-vc-ico"><i class="fa-solid fa-fingerprint"></i></span>
+<div>
+<strong>Biometric &amp; Barrier Plate Gates</strong>
+<p>Controlled gate access, digital passes and monitored entry lanes help make arrivals and departures simple.</p>
+</div>
+</div>
+</div>
+<div class="lx-vault-actions">
+<a class="sp-btn sp-btn--primary" href="parking%20plans.html">Explore VIP Membership <i class="fa-solid fa-arrow-right"></i></a>
+<a class="sp-btn sp-btn--ghost" href="location.html"><i class="fa-solid fa-map-pin"></i> View Locations</a>
+</div>
+</div>
+<!-- Vault Visual Card Showcase -->
+<div aria-hidden="true" class="lx-vault-visual lx-rv" style="--d:1">
+<div class="lx-v-stage">
+<div class="lx-v-glow"></div>
+<div class="lx-v-frame">
+<img alt="Vehicle Storage Staging" loading="lazy" src="../assets/images/park1.jpeg"/>
+<div class="lx-v-overlay">
+<span class="lx-v-tag"><i class="fa-solid fa-shield-halved"></i> LEVEL 4 SECURED VAULT</span>
+<h3>Metropolitan Executive Deck</h3>
+<div class="lx-v-pills">
+<span><i class="fa-solid fa-temperature-half"></i> 20°C Stabl.</span>
+<span><i class="fa-solid fa-bolt"></i> 150kW EV DC</span>
+<span><i class="fa-solid fa-eye"></i> 4K Live</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section aria-label="All Seven Vehicle Classes" class="lx-s lx-alt" id="fleet">
+<div class="lx-in">
+<div class="lx-hd lx-rv">
+<div>
+<div class="pv-section-label"><span></span>TAILORED FOOTPRINTS</div>
+<h2 class="pv-section-title">Dedicated parking spaces for<br/><span>a wide range of vehicle types.</span></h2>
+<p class="lx-sub">From bicycles and scooters to buses, trucks and trailers, each category has suitable bay dimensions, access routes and facility requirements.</p>
+</div>
+<!-- Interactive Filter Tabs -->
+<div aria-label="Filter Vehicle Types" class="lx-filters" role="tablist">
+<button class="lx-tab-btn active" data-target="all" type="button">All Vehicles</button>
+<button class="lx-tab-btn" data-target="cars" type="button">Cars &amp; Supercars</button>
+<button class="lx-tab-btn" data-target="bikes" type="button">Motorbikes</button>
+<button class="lx-tab-btn" data-target="micro" type="button">Cycles &amp; Scooters</button>
+<button class="lx-tab-btn" data-target="vans" type="button">Luxury Vans</button>
+<button class="lx-tab-btn" data-target="heavy" type="button">Trucks &amp; Lorries</button>
+</div>
+</div>
+<div class="lx-fleet-grid" id="lxFleetGrid">
+<!-- Vehicle 1: Supercar & Executive Sedan Vault -->
+<article class="lx-fleet-card lx-rv" data-cat="cars" style="--d:0">
+<div class="lx-fc-img">
+<img alt="Supercar Covered Bay" loading="lazy" src="../assets/images/park2.webp"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-car"></i> Cars &amp; EVs</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 14 Free Bays</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 5.0m Length</span>
+<span><i class="fa-solid fa-bolt"></i> 150kW DC Fast</span>
+</div>
+<h3>Car, Sedan &amp; SUV Parking Bays</h3>
+<p>Clearly marked standard and wide bays for daily parking, visitor stays and longer vehicle storage.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$120</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 2: High-Performance Superbike Bay -->
+<article class="lx-fleet-card lx-rv" data-cat="bikes" style="--d:1">
+<div class="lx-fc-img">
+<img alt="Superbike Stalls" loading="lazy" src="../assets/images/park3.jpg"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-motorcycle"></i> Superbikes</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 22 Free Bays</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 2.4m Length</span>
+<span><i class="fa-solid fa-shield"></i> Forged Anchor</span>
+</div>
+<h3>Motorcycle &amp; Scooter Parking Zone</h3>
+<p>Dedicated two-wheeler bays with secure anchor points, covered options and convenient rider access.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$35</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 3: Executive E-Bike & Cycle Sanctum -->
+<article class="lx-fleet-card lx-rv" data-cat="micro" style="--d:2">
+<div class="lx-fc-img">
+<img alt="Smart Cycle Sanctum" loading="lazy" src="../assets/images/park4.jpg"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-bicycle"></i> Bicycles</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 36 Free Racks</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 1.8m Length</span>
+<span><i class="fa-solid fa-plug"></i> Power Station</span>
+</div>
+<h3>Bicycle &amp; E-Bike Parking Area</h3>
+<p>Organised cycle racks and secure indoor spaces help keep bicycles and e-bikes safely parked.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$18</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 4: Scooter &amp; Three-Wheeler Bays -->
+<article class="lx-fleet-card lx-rv" data-cat="micro" style="--d:3">
+<div class="lx-fc-img">
+<img alt="Scooter Pod" loading="lazy" src="../assets/images/park8.jpg"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-bolt"></i> Scooters</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 28 Free Pods</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 1.9m Length</span>
+<span><i class="fa-solid fa-battery-half"></i> Rapid Swap</span>
+</div>
+<h3>Scooter &amp; Three-Wheeler Bays</h3>
+<p>Marked compact-vehicle bays provide practical parking for scooters, mopeds and three-wheelers.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$20</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 5: Luxury Van & Sprinter Staging -->
+<article class="lx-fleet-card lx-rv" data-cat="vans" style="--d:4">
+<div class="lx-fc-img">
+<img alt="Luxury Sprinter Bay" loading="lazy" src="../assets/images/park6.jpg"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-van-shuttle"></i> Luxury Vans</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 10 Free Bays</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 6.2m Length</span>
+<span><i class="fa-solid fa-arrows-up-down"></i> 3.8m Clearance</span>
+</div>
+<h3>Van &amp; Utility Vehicle Parking</h3>
+<p>Higher-clearance parking spaces and wider access lanes support vans and utility vehicles.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$180</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 6: Heavy Commercial Truck Hub -->
+<article class="lx-fleet-card lx-rv" data-cat="heavy" style="--d:5">
+<div class="lx-fc-img">
+<img alt="Commercial Truck Hub" loading="lazy" src="../assets/images/park7.png"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-truck"></i> Freight Trucks</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 8 Free Bays</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 9.0m Length</span>
+<span><i class="fa-solid fa-weight-hanging"></i> Heavy Load Pad</span>
+</div>
+<h3>Truck &amp; Commercial Vehicle Parking</h3>
+<p>Designated heavy-vehicle areas provide durable surfaces, turning room and monitored site access.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$280</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 7: Lorry &amp; Freight Vehicle Yard -->
+<article class="lx-fleet-card lx-rv" data-cat="heavy" style="--d:6">
+<div class="lx-fc-img">
+<img alt="Freight Lorry Terminal" loading="lazy" src="../assets/images/park8.jpg"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-truck-moving"></i> Lorries</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 5 Free Bays</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 14.5m Length</span>
+<span><i class="fa-solid fa-shield-halved"></i> Guardhouse Gate</span>
+</div>
+<h3>Lorry &amp; Freight Vehicle Yard</h3>
+<p>Spacious freight-vehicle parking with clear circulation routes and room for articulated vehicles.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$390</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+<!-- Vehicle 8: Vintage & Collector Car Chamber -->
+<article class="lx-fleet-card lx-rv" data-cat="cars" style="--d:7">
+<div class="lx-fc-img">
+<img alt="Classic Car Chamber" loading="lazy" src="../assets/images/park9.jpg"/>
+<span class="lx-fc-badge"><i class="fa-solid fa-star"></i> Classic Collector</span>
+<span class="lx-fc-status"><i class="fa-solid fa-circle"></i> 4 Free Bays</span>
+</div>
+<div class="lx-fc-body">
+<div class="lx-fc-specs">
+<span><i class="fa-solid fa-ruler-horizontal"></i> 5.2m Length</span>
+<span><i class="fa-solid fa-snowflake"></i> Climate Air</span>
+</div>
+<h3>Long-Term Vehicle Storage Bays</h3>
+<p>Choose covered, open-air or enclosed storage options for vehicles kept between trips or seasons.</p>
+<div class="lx-fc-footer">
+<div class="lx-fc-price"><b>$210</b><small>/ month</small></div>
+<a class="lx-fc-btn" href="parking%20plans.html">Book Stall <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section><section aria-label="Flagship Facilities" class="lx-s" id="facilities">
+<div class="lx-in">
+<div class="lx-hd lx-rv">
+<div>
+<div class="pv-section-label"><span></span>PREMIER ARCHITECTURE</div>
+<h2 class="pv-section-title">Purpose-built parking facilities.<br/><span>for cars, two-wheelers and commercial fleets.</span></h2>
+<p class="lx-sub">Find practical parking close to business districts, transport hubs, residential areas and commercial destinations.</p>
+</div>
+<a class="lx-more" href="location.html">View All Locations <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+<div class="lx-hub-grid">
+<!-- Facility 1 -->
+<div class="lx-hub-card lx-rv" style="--d:0">
+<div class="lx-hc-img">
+<img alt="Metropolitan Terminal" loading="lazy" src="../assets/images/park10.jpeg"/>
+<span class="lx-hc-tag">Financial District</span>
+</div>
+<div class="lx-hc-info">
+<h3>Central Multi-Level Parking</h3>
+<p><i class="fa-solid fa-location-dot"></i> 100 Bay Street, Downtown</p>
+<div class="lx-hc-meta">
+<span><i class="fa-solid fa-square-parking"></i> 450 Luxury Bays</span>
+<span><i class="fa-solid fa-bolt"></i> 32 Superchargers</span>
+</div>
+<div class="lx-hc-price">
+<span class="lx-hc-rate"><strong>From $120</strong><small>/ month</small></span>
+<a class="lx-hc-link" href="location.html">View Facility <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</div>
+<!-- Facility 2 -->
+<div class="lx-hub-card lx-rv" style="--d:1">
+<div class="lx-hc-img">
+<img alt="Skyview AeroDeck" loading="lazy" src="../assets/images/park11.jpg"/>
+<span class="lx-hc-tag">Airport Terminal</span>
+</div>
+<div class="lx-hc-info">
+<h3>EV Charging &amp; Parking Hub</h3>
+<p><i class="fa-solid fa-location-dot"></i> Terminal 3 Plaza, Int'l Airport</p>
+<div class="lx-hc-meta">
+<span><i class="fa-solid fa-square-parking"></i> 680 Covered Bays</span>
+<span><i class="fa-solid fa-shuttle-van"></i> Terminal Valet</span>
+</div>
+<div class="lx-hc-price">
+<span class="lx-hc-rate"><strong>From $140</strong><small>/ month</small></span>
+<a class="lx-hc-link" href="location.html">View Facility <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</div>
+<!-- Facility 3 -->
+<div class="lx-hub-card lx-rv" style="--d:2">
+<div class="lx-hc-img">
+<img alt="Westside Logistics" loading="lazy" src="../assets/images/park3.7.jpg"/>
+<span class="lx-hc-tag">Logistics Corridor</span>
+</div>
+<div class="lx-hc-info">
+<h3>Commercial Fleet Parking Yard</h3>
+<p><i class="fa-solid fa-location-dot"></i> Port Gateway Ave, Industrial Zone</p>
+<div class="lx-hc-meta">
+<span><i class="fa-solid fa-truck"></i> 180 Heavy Bays</span>
+<span><i class="fa-solid fa-shield"></i> Armed Checkpoint</span>
+</div>
+<div class="lx-hc-price">
+<span class="lx-hc-rate"><strong>From $260</strong><small>/ month</small></span>
+<a class="lx-hc-link" href="location.html">View Facility <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</div>
+<!-- Facility 4 -->
+<div class="lx-hub-card lx-rv" style="--d:3">
+<div class="lx-hc-img">
+<img alt="Marina Two-Wheeler Pavilion" loading="lazy" src="../assets/images/park8.jpg"/>
+<span class="lx-hc-tag">Marina Promenade</span>
+</div>
+<div class="lx-hc-info">
+<h3>Two-Wheeler Parking Pavilion</h3>
+<p><i class="fa-solid fa-location-dot"></i> Harbour Boardwalk &amp; Piers</p>
+<div class="lx-hc-meta">
+<span><i class="fa-solid fa-motorcycle"></i> 320 Bike Bays</span>
+<span><i class="fa-solid fa-lock"></i> Ground Anchors</span>
+</div>
+<div class="lx-hc-price">
+<span class="lx-hc-rate"><strong>From $35</strong><small>/ month</small></span>
+<a class="lx-hc-link" href="location.html">View Facility <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section aria-label="Facility Environmental HUD" class="lx-s lx-alt" id="hud">
+<div class="lx-in lx-hud-grid">
+<div class="lx-hud-info lx-rv" style="--d:0">
+<div class="pv-section-label"><span></span>PRECISION ENVIRONMENT</div>
+<h2 class="pv-section-title">Reliable parking access &amp;<br/><span>facility-wide security.</span></h2>
+<p class="lx-sub">SPOTLY facilities are designed around organised parking, monitored access, clear vehicle routes, well-lit bays and dependable day-to-day operations.</p>
+<div class="lx-hud-bullets">
+<div class="lx-hb-item">
+<span class="lx-hb-ico"><i class="fa-solid fa-wind"></i></span>
+<div><strong>Active HEPA Air Scrubbing</strong><small>Traps 99.97% of airborne dust and particulate matter.</small></div>
+</div>
+<div class="lx-hb-item">
+<span class="lx-hb-ico"><i class="fa-solid fa-droplet-slash"></i></span>
+<div><strong>Precision Dehumidification</strong><small>Maintains 45-50% relative humidity to protect leather and carbon fiber.</small></div>
+</div>
+<div class="lx-hb-item">
+<span class="lx-hb-ico"><i class="fa-solid fa-shield-virus"></i></span>
+<div><strong>AI Thermal Intrusion Radar</strong><small>Infrared scanning flags unauthorized proximity within 2 milliseconds.</small></div>
+</div>
+<div class="lx-hb-item">
+<span class="lx-hb-ico"><i class="fa-solid fa-fire-extinguisher"></i></span>
+<div><strong>Micro-Mist Fire Suppression</strong><small>Non-damaging clean-agent gas suppression leaves no chemical residue.</small></div>
+</div>
+</div>
+</div>
+<!-- Interactive Environmental HUD Card -->
+<div aria-hidden="true" class="lx-hud-visual lx-rv" style="--d:1">
+<div class="lx-hud-card">
+<div class="lx-hud-top">
+<div>
+<span class="lx-ht-tag"><i class="fa-solid fa-circle-nodes"></i> VAULT TELEMETRY</span>
+<h3>Vault 01 • environmental hud</h3>
+</div>
+<span class="lx-ht-status"><i class="fa-solid fa-circle"></i> OPTIMAL</span>
+</div>
+<div class="lx-hud-gauges">
+<div class="lx-gauge">
+<span class="lx-g-val">20.8°C</span>
+<span class="lx-g-lbl">TEMPERATURE</span>
+<div class="lx-g-bar"><i style="width: 72%;"></i></div>
+<small>TARGET: 20-22°C</small>
+</div>
+<div class="lx-gauge">
+<span class="lx-g-val">48%</span>
+<span class="lx-g-lbl">HUMIDITY</span>
+<div class="lx-g-bar"><i style="width: 48%;"></i></div>
+<small>TARGET: 45-50%</small>
+</div>
+<div class="lx-gauge">
+<span class="lx-g-val">99.9%</span>
+<span class="lx-g-lbl">AIR PURITY</span>
+<div class="lx-g-bar"><i style="width: 99%;"></i></div>
+<small>HEPA ACTIVE</small>
+</div>
+<div class="lx-gauge">
+<span class="lx-g-val">480V</span>
+<span class="lx-g-lbl">EV 3-PHASE</span>
+<div class="lx-g-bar"><i style="width: 88%;"></i></div>
+<small>LOAD: BALANCED</small>
+</div>
+</div>
+<div class="lx-hud-telemetry">
+<div class="lx-ht-col"><small>ANPR BARRIER</small><strong>0.08s LATENCY</strong></div>
+<div class="lx-ht-col"><small>THERMAL CAMS</small><strong>36 ARMED</strong></div>
+<div class="lx-ht-col"><small>CONCIERGE</small><strong>ON-DUTY</strong></div>
+</div>
+</div>
+</div>
+</div>
+</section><section aria-label="VIP Parking Tiers" class="lx-s" id="plans">
+<div class="lx-in">
+<div class="lx-hd lx-rv">
+<div>
+<div class="pv-section-label"><span></span>MEMBERSHIP TIERS</div>
+<h2 class="pv-section-title">VIP parking passes &amp;<br/><span>dedicated stalls.</span></h2>
+<p class="lx-sub">Choose hourly, daily, weekly or monthly parking, with reserved bays and longer-term storage options at selected facilities.</p>
+</div>
+<a class="lx-more" href="pricing.html">Compare All Pricing <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+<div class="lx-tier-grid">
+<!-- Tier 1 -->
+<div class="lx-tier-card lx-rv" style="--d:0">
+<span class="lx-t-name">Silver Commuter</span>
+<div class="lx-t-price"><b>$85</b><span>/ month</span></div>
+<p>Designed for daily executives and urban commuters who need frictionless entry every morning.</p>
+<ul class="lx-t-list">
+<li><i class="fa-solid fa-circle-check"></i> Instant ANPR License Plate Entry</li>
+<li><i class="fa-solid fa-circle-check"></i> Covered parking deck access</li>
+<li><i class="fa-solid fa-circle-check"></i> Standard Level 2 EV charging access</li>
+<li><i class="fa-solid fa-circle-check"></i> 24/7 CCTV facility surveillance</li>
+</ul>
+<a class="sp-btn sp-btn--ghost lx-t-btn" href="parking%20plans.html">Select Silver Pass</a>
+</div>
+<!-- Tier 2 (Featured) -->
+<div class="lx-tier-card featured lx-rv" style="--d:1">
+<span class="lx-t-featured-tag">MOST POPULAR VIP</span>
+<span class="lx-t-name">Gold Executive Bay</span>
+<div class="lx-t-price"><b>$160</b><span>/ month</span></div>
+<p>Guaranteed assigned personal stall reserved exclusively for your vehicle with premium amenities.</p>
+<ul class="lx-t-list">
+<li><i class="fa-solid fa-circle-check"></i> <strong>Guaranteed Assigned Bay</strong> 24/7</li>
+<li><i class="fa-solid fa-circle-check"></i> Level 3 DC Fast Charging integrated</li>
+<li><i class="fa-solid fa-circle-check"></i> Personal 4K live app camera stream</li>
+<li><i class="fa-solid fa-circle-check"></i> Keyless barrier priority express lane</li>
+<li><i class="fa-solid fa-circle-check"></i> Bi-weekly exterior rinse &amp; wipe</li>
+</ul>
+<a class="sp-btn sp-btn--primary lx-t-btn" href="parking%20plans.html">Select Gold Bay</a>
+</div>
+<!-- Tier 3 -->
+<div class="lx-tier-card lx-rv" style="--d:2">
+<span class="lx-t-name">Platinum Vault Member</span>
+<div class="lx-t-price"><b>$290</b><span>/ month</span></div>
+<p>Enclosed private chamber for supercars, luxury RVs, classic collectors, and executive fleets.</p>
+<ul class="lx-t-list">
+<li><i class="fa-solid fa-circle-check"></i> Climate &amp; Humidity regulated chamber</li>
+<li><i class="fa-solid fa-circle-check"></i> Private biometric fingerprint gate access</li>
+<li><i class="fa-solid fa-circle-check"></i> Dedicated concierge valet assistance</li>
+<li><i class="fa-solid fa-circle-check"></i> Battery tender &amp; tire pressure oversight</li>
+<li><i class="fa-solid fa-circle-check"></i> Full ceramic detailing once a quarter</li>
+</ul>
+<a class="sp-btn sp-btn--ghost lx-t-btn" href="parking%20plans.html">Select Platinum Vault</a>
+</div>
+</div>
+</div>
+</section><section aria-label="Client Testimonials" class="lx-s lx-alt" id="reviews">
+<div class="lx-in">
+<div class="lx-hd lx-rv">
+<div>
+<div class="pv-section-label"><span></span>VIP ENDORSEMENTS</div>
+<h2 class="pv-section-title">What our clients say<br/><span>about Spotly luxury.</span></h2>
+</div>
+<div class="lx-arrows">
+<button aria-label="Previous review" id="lxPrev" type="button"><i class="fa-solid fa-chevron-left"></i></button>
+<button aria-label="Next review" id="lxNext" type="button"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+</div>
+<div class="lx-rev-wrap">
+<div class="lx-rev" id="lxRev">
+<!-- Review 1 -->
+<article class="lx-rc">
+<div class="lx-who">
+<span class="lx-av">JL</span>
+<div><b>Jonathan Laurent</b><small>Porsche 911 GT3 Owner</small></div>
+</div>
+<div class="lx-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+<p><i class="fa-solid fa-quote-left"></i>The climate vault is unparalleled. My car sits in a dust-free 20°C chamber with a continuous battery tender. The live video on the SPOTLY app gives me total calm whenever I travel abroad.</p>
+</article>
+<!-- Review 2 -->
+<article class="lx-rc">
+<div class="lx-who">
+<span class="lx-av">VK</span>
+<div><b>Vikram Kapoor</b><small>Executive Sprinter Fleet Lead</small></div>
+</div>
+<div class="lx-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+<p><i class="fa-solid fa-quote-left"></i>Finding secure 3.8m clearance bays for our VIP luxury sprinters was impossible in the city center. SPOTLY's wide turnarounds, fast gate cameras, and overnight security guards have transformed our logistics.</p>
+</article>
+<!-- Review 3 -->
+<article class="lx-rc">
+<div class="lx-who">
+<span class="lx-av">CS</span>
+<div><b>Claire St. Germain</b><small>Ducati Panigale V4 Owner</small></div>
+</div>
+<div class="lx-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+<p><i class="fa-solid fa-quote-left"></i>The forged steel ground anchor and dedicated charging plug at the motorcycle bay gave me the confidence to store my bike in the city. Truly the gold standard in vehicle parking.</p>
+</article>
+</div>
+</div>
+<div class="lx-dots" id="lxDots"></div>
+</div>
+</section><section aria-label="VIP Membership &amp; Space Reservation" class="lx-s lx-cta-s" id="start">
+<div class="lx-in lx-cta-g">
+<div class="lx-offer lx-rv">
+<h2>Join The <em>VIP Parking Sanctum</em></h2>
+<p>Choose a facility, select your vehicle category and reserve a suitable parking bay in a few simple steps.</p>
+<a class="sp-btn sp-btn--primary" href="parking%20plans.html">Reserve Your VIP Bay <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+<form class="lx-news lx-rv" id="lxNews" novalidate="">
+<span class="lx-ico"><i class="fa-solid fa-envelope-open-text"></i></span>
+<div class="lx-news-b">
+<h3>Receive Private Space Updates</h3>
+<p>Exclusive access to newly commissioned facilities, private vault expansions, and tailored membership privileges.</p>
+<div class="lx-fld">
+<input aria-label="Email address" id="lxMail" placeholder="Enter your email address" required="" type="email"/>
+<button class="sp-btn sp-btn--primary" type="submit">Subscribe</button>
+</div>
+<small id="lxMsg" role="status"></small>
+</div>
+</form>
+</div>
+</section></div></main>
+<!-- Universal Auth Modal (Sign In & Sign Up) -->
+<div aria-modal="true" class="modal-overlay" id="authModalOverlay" role="dialog">
+<div class="modal-box">
+<button aria-label="Close dialog" class="modal-close-btn" id="authModalClose"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+<div style="padding: 36px 30px;">
+<div style="text-align:center; margin-bottom:24px;">
+<div class="brand-logo" style="justify-content:center; margin-bottom:12px;">
+<div class="brand-icon-box"><div class="brand-icon-p">P</div></div>
+<div class="brand-name"><span class="brand-spot">SPOT</span><span class="brand-ly">LY</span></div>
+</div>
+<h3>Welcome to SPOTLY Parking</h3>
+<p style="font-size:0.9rem;">Manage slot reservations, passes &amp; invoices</p>
+</div>
+<div class="auth-nav-tabs">
+<button class="auth-tab-btn active" data-target="loginTabPane" type="button">Sign In</button>
+<button class="auth-tab-btn" data-target="signupTabPane" type="button">Create Account</button>
+</div>
+<!-- Login Form -->
+<div class="auth-form-view" id="loginTabPane">
+<form id="loginForm">
+<div class="form-group">
+<label class="form-label" for="loginEmail">Email Address</label>
+<input class="form-control" id="loginEmail" placeholder="name@domain.com" required="" type="email" value="customer@spotly.com"/>
+</div>
+<div class="form-group">
+<label class="form-label" for="loginPass">Password</label>
+<input class="form-control" id="loginPass" placeholder="••••••••" required="" type="password" value="spotly2026"/>
+</div>
+<div class="form-group">
+<label class="form-label" for="loginRoleSelect">Account Type</label>
+<select class="form-control" id="loginRoleSelect">
+<option value="customer">Customer Portal (Bookings &amp; Passes)</option>
+<option value="admin">Facility Administrator (Command Center)</option>
+</select>
+</div>
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:0.88rem;">
+<label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+<input checked="" type="checkbox"/> Remember me
+              </label>
+<a href="#" onclick="showToast('Password reset link sent to email.', 'mail')" style="color:var(--primary-orange);">Forgot password?</a>
+</div>
+<button class="btn btn-primary" style="width:100%;" type="submit">Sign In →</button>
+</form>
+</div>
+<!-- Signup Form -->
+<div class="auth-form-view" id="signupTabPane" style="display:none;">
+<form id="signupForm">
+<div class="form-group">
+<label class="form-label" for="regName">Full Name</label>
+<input class="form-control" id="regName" placeholder="Alexander Wright" required="" type="text"/>
+</div>
+<div class="form-group">
+<label class="form-label" for="regEmail">Email Address</label>
+<input class="form-control" id="regEmail" placeholder="name@domain.com" required="" type="email"/>
+</div>
+<div class="form-group">
+<label class="form-label" for="regPlate">Default Vehicle License Plate</label>
+<input class="form-control" id="regPlate" placeholder="e.g. CA-784-XYZ" required="" type="text"/>
+</div>
+<div class="form-group">
+<label class="form-label" for="regPass">Create Password</label>
+<input class="form-control" id="regPass" placeholder="At least 8 characters" required="" type="password"/>
+</div>
+<button class="btn btn-primary" style="width:100%;" type="submit">Register Account →</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const nodes=document.querySelectorAll('.lx-page .lx-rv');
+ if(!('IntersectionObserver' in window)){nodes.forEach(n=>n.classList.add('in'));return;}
+ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+ nodes.forEach(n=>io.observe(n));
+});
+</script>    <script src="../assets/js/script.js"></script>
+</body>
+</html>

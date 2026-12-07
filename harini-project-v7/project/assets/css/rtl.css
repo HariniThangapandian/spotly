@@ -1,0 +1,466 @@
+/* === style.css === */
+html[dir="rtl"] .sp-rtl-ico {
+ transform: scaleX(-1); 
+}
+html[dir="rtl"] .sp-login-arrow {
+ scale: -1 1; 
+}
+html[dir="rtl"] .sp-login:hover .sp-login-arrow {
+ translate: -4px 0; 
+}
+@media (max-width: 1024px) {
+html[dir="rtl"] .sp-nav {
+ transform: translateX(-105%); box-shadow: 30px 0 70px rgba(0, 0, 0, 0.45); 
+}
+html[dir="rtl"] .sp-item {
+ translate: -24px 0; 
+}
+}
+html[dir="rtl"] {
+ --dir: -1; 
+}
+html[dir="rtl"] .sp-btn .sp-arrow {
+ scale: -1 1; 
+}
+html[dir="rtl"] .hc-car {
+ scale: -1 1; 
+}
+html[dir="rtl"] .hc-beam {
+ scale: -1 1; 
+}
+html[dir="rtl"] .hc-streaks i {
+ background: linear-gradient(to right, rgba(255, 255, 255, 0.8), transparent); 
+}
+html[dir="rtl"] .hc-scroll {
+ translate: 50% 0; 
+}
+html[dir="rtl"] .hl-car, html[dir="rtl"] .hl-refl {
+ scale: -1 1; 
+}
+html[dir="rtl"] .hl-track {
+ animation-direction: reverse; 
+}
+html[dir="rtl"] .cn-car img {
+ scale: -1 1; 
+}
+html[dir="rtl"] .cn-beam {
+ scale: -1 1; 
+}
+html[dir="rtl"] .cn-crumbs .cn-ico,
+html[dir="rtl"] .cn-arrow {
+ scale: -1 1; 
+}
+html[dir="rtl"] .cn-submit .sp-hero-icon {
+ scale: -1 1; 
+}
+html[dir="rtl"] .cn-word {
+ letter-spacing: 0; 
+}
+html[dir="rtl"] .ax-back i {
+ scale: -1 1; 
+}
+html[dir="rtl"] .ax-back:hover {
+ translate: 3px 0; 
+}
+html[dir="rtl"] .ax-back:hover i {
+ translate: 3px 0; 
+}
+
+/* === dashboard.css === */
+@media (max-width: 1024px) {
+html[dir="rtl"] .side {
+ transform: translateX(102%); 
+}
+}
+
+/* === header.css === */
+html[dir="rtl"] .sp-hd {
+font-family:"Inter","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif
+}
+html[dir="rtl"] .sp-rtl-ico {
+transform:none
+}
+html[dir="rtl"] .sp-rtl-ico {
+ transform: scaleX(-1); 
+}
+html[dir="rtl"] .sp-login-arrow {
+ scale: -1 1; 
+}
+html[dir="rtl"] .sp-login:hover .sp-login-arrow {
+ translate: -4px 0; 
+}
+@media (max-width: 1024px) {
+html[dir="rtl"] .sp-nav {
+ transform: translateX(-105%); box-shadow: 30px 0 70px rgba(0, 0, 0, 0.45); 
+}
+html[dir="rtl"] .sp-item {
+ translate: -24px 0; 
+}
+}
+
+/* === page-banner.css === */
+html[dir="rtl"] .pb-banner {
+ --dir: -1; 
+}
+html[dir="rtl"] .pb-btn svg.pb-flip {
+ scale: -1 1; 
+}
+html[dir="rtl"] .pb-veh img {
+ scale: -1 1; 
+}
+html[dir="rtl"] .pb-beam {
+ scale: -1 1; 
+}
+html[dir="rtl"] .pb-crumbs svg {
+ scale: -1 1; 
+}
+html[dir="rtl"] .pb-word {
+ letter-spacing: 0; 
+}
+
+/* === locations.css === */
+[dir="rtl"] .lc-btn:hover i {
+ transform: translateX(-4px); 
+}
+[dir="rtl"] .lc-crumbs i {
+ transform: scaleX(-1); 
+}
+[dir="rtl"] .lc-row:hover {
+ transform: translateX(-4px); 
+}
+[dir="rtl"] .lc-card:hover .lc-go {
+ transform: rotate(45deg) scaleX(-1); 
+}
+[dir="rtl"] .lc-pan-ico {
+ transform: translateX(50%); 
+}
+[dir="rtl"] .lc-timeline::after {
+ transform-origin: right; 
+}
+[dir="rtl"] .lc-step-no {
+ transform: translateX(50%); 
+}
+@media (max-width: 767px) {
+[dir="rtl"] .lc-pan-ico {
+ transform: none; 
+}
+[dir="rtl"] .lc-pan-tag {
+ transform: none; 
+}
+}
+
+/* === about-services.css === */
+html[dir="rtl"] .abs-sign {
+ translate: 50% 0; 
+}
+html[dir="rtl"] .abs-cta::after {
+ background-position: left bottom; 
+}
+html[dir="rtl"] .abs-btn svg {
+ transform: scaleX(-1); 
+}
+html[dir="rtl"] .abs-btn:hover svg {
+ transform: scaleX(-1) translateX(4px); 
+}
+
+/* === about-luxury-section.css === */
+html[dir="rtl"] .ab-btn-d:hover i {
+transform:scaleX(-1) translateX(5px)
+}
+
+/* === legacy-rtl.css === */
+html[dir="rtl"] {
+
+  direction: rtl;
+  text-align: right;
+
+}
+html[dir="rtl"] body {
+
+  font-family: 'Tajawal', 'Cairo', 'Plus Jakarta Sans', sans-serif;
+
+}
+html[dir="rtl"] .header-inner {
+
+  flex-direction: row;
+
+}
+html[dir="rtl"] .brand-logo {
+
+  flex-direction: row;
+
+}
+html[dir="rtl"] .brand-icon-box {
+
+  margin-left: 4px;
+  margin-right: 0;
+
+}
+html[dir="rtl"] .nav-list {
+
+  flex-direction: row;
+
+}
+html[dir="rtl"] .nav-dropdown {
+
+  left: auto;
+  right: 0;
+
+}
+html[dir="rtl"] .dropdown-link:hover {
+
+  transform: translateX(-3px);
+
+}
+html[dir="rtl"] .nav-link.active::after {
+
+  left: 15px;
+  right: 15px;
+
+}
+html[dir="rtl"] .btn-login-pill {
+
+  padding: 5px 6px 5px 16px;
+
+}
+html[dir="rtl"] .btn-login-arrow {
+
+  transform: rotate(180deg);
+
+}
+html[dir="rtl"] .btn-login-pill:hover .btn-login-arrow {
+
+  transform: rotate(180deg) translateX(3px);
+
+}
+html[dir="rtl"] .mobile-nav-drawer {
+
+  right: auto;
+  left: -100%;
+  border-left: none;
+  border-right: 1px solid var(--border-light);
+  box-shadow: 10px 0 30px rgba(0, 0, 0, 0.25);
+  transition: left 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+
+}
+html[dir="rtl"] .mobile-nav-drawer.open {
+
+  left: 0;
+  right: auto;
+
+}
+html[dir="rtl"] .mobile-submenu {
+
+  padding-left: 0;
+  padding-right: 20px;
+
+}
+html[dir="rtl"] .modal-close-btn {
+
+  right: auto;
+  left: 18px;
+
+}
+html[dir="rtl"] .toast-container {
+
+  right: auto;
+  left: 24px;
+
+}
+html[dir="rtl"] .footer-col h4::after {
+
+  left: auto;
+  right: 0;
+
+}
+html[dir="rtl"] .footer-links a:hover {
+
+  transform: translateX(-4px);
+
+}
+html[dir="rtl"] .form-icon-left {
+
+  left: auto;
+  right: 16px;
+
+}
+html[dir="rtl"] .input-with-icon {
+
+  padding-left: 16px;
+  padding-right: 46px;
+
+}
+html[dir="rtl"] .text-start {
+
+  text-align: right !important;
+
+}
+html[dir="rtl"] .badge {
+
+  flex-direction: row;
+
+}
+html[dir="rtl"] .slot-card-meta {
+
+  text-align: right;
+
+}
+
+/* === rtl.css === */
+html[dir="rtl"] body {
+
+    text-align: start;
+
+}
+html[dir="rtl"] .fa-arrow-right,
+html[dir="rtl"] .fa-arrow-up-right-from-square {
+ transform: scaleX(-1); 
+}
+html[dir="rtl"] .pv-about-outline-box {
+ left: auto; right: auto; 
+}
+html[dir="rtl"] .pv-about-visual {
+ direction: rtl; 
+}
+html[dir="rtl"] .pv-stat-item {
+ border-right: 0; 
+}
+html[dir="rtl"] .pv-service-number {
+ left: 18px; right: auto; 
+}
+html[dir="rtl"] .pv-service-link i {
+ transform: scaleX(-1); 
+}
+html[dir="rtl"] .pv-footer-bottom {
+ flex-direction: row-reverse; 
+}
+html[dir="rtl"] body,
+html[dir="rtl"] .sp-hd,
+html[dir="rtl"] .hc,
+html[dir="rtl"] .hl {
+
+    font-family: "Inter", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+
+}
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+
+    letter-spacing: 0 !important;
+
+}
+html[dir="rtl"] .sp-rtl-ico {
+ transform: none; 
+}
+
+/* === Additional rtl.css compatibility rules from header changes reference === */
+/* =========================================
+   SPOTLY - RTL OVERRIDES
+   <html dir="rtl"> is set by assets/js/rtl.js.
+   Header + heroes use logical properties, so this file only holds
+   the physical-direction leftovers (older sections, arrows, images).
+========================================= */
+
+html[dir="rtl"] body {
+    text-align: start;
+}
+
+/* arrow icons point the reading direction */
+html[dir="rtl"] .fa-arrow-right,
+html[dir="rtl"] .fa-arrow-up-right-from-square { transform: scaleX(-1); }
+
+/* about / services (existing sections) */
+html[dir="rtl"] .pv-about-outline-box { left: auto; right: auto; }
+html[dir="rtl"] .pv-about-visual { direction: rtl; }
+html[dir="rtl"] .pv-stat-item { border-right: 0; }
+html[dir="rtl"] .pv-service-number { left: 18px; right: auto; }
+html[dir="rtl"] .pv-service-link i { transform: scaleX(-1); }
+html[dir="rtl"] .pv-footer-bottom { flex-direction: row-reverse; }
+
+/* typeface fallback for Arabic / Urdu script if text is translated */
+html[dir="rtl"] body,
+html[dir="rtl"] .sp-hd,
+html[dir="rtl"] .hc,
+html[dir="rtl"] .hl {
+    font-family: "Inter", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+    letter-spacing: 0 !important;
+}
+
+/* globe icon: never mirror it */
+html[dir="rtl"] .sp-rtl-ico { transform: none; }
+
+
+/* =========================================================
+   SITE-WIDE RTL COMPLETION
+   Applied to every page by the shared direction controller.
+========================================================= */
+html[dir="rtl"] {
+    direction: rtl;
+}
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: start;
+}
+html[dir="rtl"] :where(input, textarea, select, .form-control, .form-input) {
+    direction: rtl;
+    text-align: start;
+}
+html[dir="rtl"] :where(ul, ol, .nav-list, .footer-links, .breadcrumb, .breadcrumbs) {
+    padding-inline-start: revert;
+    padding-inline-end: 0;
+}
+html[dir="rtl"] :where(.header-inner, .nav-list, .sp-bar, .sp-actions, .sp-right) {
+    direction: rtl;
+}
+html[dir="rtl"] .sp-nav {
+    direction: rtl;
+}
+html[dir="rtl"] :where(.nav-dropdown, .dropdown-menu, .sp-panel) {
+    text-align: right;
+}
+html[dir="rtl"] :where(.form-icon-left, .input-icon-left) {
+    left: auto;
+    right: 16px;
+}
+html[dir="rtl"] :where(.input-with-icon, .form-control.has-icon) {
+    padding-left: 16px;
+    padding-right: 46px;
+}
+html[dir="rtl"] :where(.modal-close-btn, .close-btn) {
+    right: auto;
+    left: 18px;
+}
+html[dir="rtl"] :where(.toast-container, .toast-wrap) {
+    right: auto;
+    left: 24px;
+}
+html[dir="rtl"] :where(.footer-col h4::after) {
+    left: auto;
+    right: 0;
+}
+html[dir="rtl"] :where(.btn-login-arrow, .sp-login-arrow, .fa-arrow-right, .fa-arrow-left) {
+    transform: scaleX(-1);
+}
+html[dir="rtl"] :where(.side, .sidebar) {
+    right: auto;
+    left: 0;
+}
+@media (max-width: 1024px) {
+    html[dir="rtl"] .side {
+        transform: translateX(102%);
+    }
+}
+
+
+/* ---- SPOTLY footer (responsive) ---- */
+html[dir="rtl"] .sf-links a:hover,html[dir="rtl"] .sf-reach a:hover{transform:translateX(-4px)}
+
+/* ---- SCROLL ANIMATIONS (fade-up, zoom-in ...) ---- */
+/* enters from the left */
+html[dir="rtl"].sa-on [data-anim="fade-left"]:not(.sa-in){transform:translate3d(calc(var(--sa-dist) * -1),0,0)}
+html[dir="rtl"].sa-on [data-anim="fade-right"]:not(.sa-in){transform:translate3d(var(--sa-dist),0,0)}
+
+/* ---- PRICING - six-point guarantee image cards ---- */
+html[dir="rtl"] .gx-btn svg{transform:scaleX(-1)}
+html[dir="rtl"] .gx-btn:hover svg{transform:scaleX(-1) translateX(4px)}

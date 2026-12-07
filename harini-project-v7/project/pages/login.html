@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0E0E0E">
+    <meta name="description" content="Log in to reserve slots, manage monthly passes and download receipts with SPOTLY.">
+    <title>SPOTLY | Log In</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+
+<body class="ax-body" data-page="auth">
+
+<!-- animated backdrop -->
+<div class="ax-bg" aria-hidden="true">
+    <span class="ax-orb ax-orb--1"></span>
+    <span class="ax-orb ax-orb--2"></span>
+    <span class="ax-orb ax-orb--3"></span>
+    <span class="ax-grid"></span>
+    <span class="ax-scan"></span>
+</div>
+
+<main class="ax-page">
+
+    <!-- LEFT: welcome + real photo -->
+    <section class="ax-visual" aria-label="Welcome">
+        <a href="index.html" class="ax-brand" aria-label="SPOTLY home">
+            <span class="ax-brand-mark"><i class="fa-solid fa-square-parking"></i></span>
+            <span class="ax-brand-text">SPOT<span>LY</span></span>
+        </a>
+
+        <div class="ax-copy">
+            <span class="ax-pill ax-rv" style="--i:0"><i class="ax-pill-dot"></i>Customer &amp; admin access</span>
+            <h2 class="ax-hero ax-rv" style="--i:1">Your slot is <span>waiting for you.</span></h2>
+            <p class="ax-lead ax-rv" style="--i:2">Log in to reserve a slot, renew your monthly pass and download receipts anywhere, anytime.</p>
+            <ul class="ax-points">
+                <li class="ax-rv" style="--i:3"><i class="fa-solid fa-check"></i>Reserve parking slots in seconds</li>
+                <li class="ax-rv" style="--i:4"><i class="fa-solid fa-check"></i>Manage monthly passes in one place</li>
+                <li class="ax-rv" style="--i:5"><i class="fa-solid fa-check"></i>Payment history and instant receipts</li>
+            </ul>
+        </div>
+
+        <!-- IMAGE · login side photo
+             Put your file at assets/images/auth-login.jpg. If it is missing, the default URL in script.js (AUTH_DEFAULT_IMAGE_URL) is used. -->
+        <figure class="ax-photo ax-rv" style="--i:6">
+            <img data-src="../assets/images/auth-login.jpg" alt="Car parked in a covered garage">
+            <span class="ax-sweep" aria-hidden="true"></span>
+            <div class="ax-slot" aria-hidden="true">
+                <span class="ax-slot-tag">Slot B-12 · Free</span>
+                <span class="ax-slot-box"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <figcaption class="ax-rating">
+                <div>
+                    <strong>4.9 / 5</strong>
+                    <span class="ax-stars" aria-label="Rated 4.9 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <!-- IMAGE · small car thumbnail: assets/images/car-luxury-real.png -->
+                <img class="ax-thumb" data-src="../assets/images/auth-login-thumb.jpg" alt="">
+            </figcaption>
+        </figure>
+    </section>
+
+    <!-- RIGHT: login form -->
+    <section class="ax-form-section" aria-label="Log in form">
+
+
+        <div class="ax-card" data-tilt>
+            <div class="ax-seg" data-active="login">
+                <span class="ax-seg-thumb" aria-hidden="true"></span>
+                <a href="login.html" class="is-active" aria-current="page">Log In</a>
+                <a href="signup.html">Sign Up</a>
+            </div>
+
+            <h1 class="ax-title ax-rv" style="--i:1">Welcome back</h1>
+            <p class="ax-sub ax-rv" style="--i:2">Log in to manage your reservations, passes and receipts.</p>
+
+            <div class="ax-roles ax-rv" style="--i:3" role="group" aria-label="Account type">
+                <button type="button" class="ax-role is-on" data-role="customer" aria-pressed="true"><i class="fa-solid fa-user"></i>Customer</button>
+                <button type="button" class="ax-role" data-role="admin" aria-pressed="false"><i class="fa-solid fa-user-gear"></i>Admin</button>
+            </div>
+
+            <form id="login-form" class="ax-form" novalidate>
+                <div class="ax-field ax-rv" style="--i:4">
+                    <label for="li-email">Email address</label>
+                    <div class="ax-input">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input id="li-email" type="email" placeholder="you@example.com" autocomplete="email">
+                    </div>
+                    <small class="ax-err"></small>
+                </div>
+
+                <div class="ax-field ax-rv" style="--i:5">
+                    <label for="li-password">Password</label>
+                    <div class="ax-input ax-input--pw">
+                        <i class="fa-solid fa-lock"></i>
+                        <input id="li-password" type="password" placeholder="Enter your password" autocomplete="current-password">
+                        <button type="button" class="ax-eye" data-for="li-password" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                    <small class="ax-err"></small>
+                </div>
+
+                <div class="ax-row ax-rv" style="--i:6">
+                    <label class="ax-check"><input type="checkbox" checked> Remember me</label>
+                    <a href="#" class="ax-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="ax-btn ax-rv" style="--i:7">
+                    <span class="ax-btn-txt">Log In</span>
+                    <span class="ax-spin" aria-hidden="true"></span>
+                </button>
+            </form>
+
+            <div class="ax-divider ax-rv" style="--i:8">or continue with</div>
+            <div class="ax-social ax-rv" style="--i:9">
+                <a href="#" class="ax-social-btn"><i class="fa-brands fa-google"></i>Google</a>
+                <a href="#" class="ax-social-btn"><i class="fa-brands fa-apple"></i>Apple</a>
+            </div>
+
+            <p class="ax-switch ax-rv" style="--i:10">New to SPOTLY? <a href="signup.html" class="ax-link">Create an account</a></p>
+        </div>
+    </section>
+
+</main>
+
+<div class="ax-toast" role="status" aria-live="polite"></div>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

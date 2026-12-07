@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPOTLY Vehicle Storage | Exotic & Classic Vehicle Storage Sanctuary</title>
+  <meta name="description" content="SPOTLY Vehicle Storage offers museum-grade climate-controlled storage, CTEK battery maintenance, white-glove valet, and private biometric suites for supercars.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Home luxury uses the same Spotly charcoal + orange palette as the other pages. */
+    .spotly-luxury-page { background: #131313; color: #fafafa; font-family: 'Inter', sans-serif; }
+    .spotly-luxury-page h1, .spotly-luxury-page h2, .spotly-luxury-page h3,
+    .spotly-luxury-page h4, .spotly-luxury-page .brand-name { font-family: 'Laila', sans-serif; }
+    .spotly-luxury-page .hy { --gold-l: #FFA45E; --gold: #F28B35; --gold-d: #DE6A12; }
+    .spotly-luxury-page .hy-word { -webkit-text-stroke-color: rgba(242,139,53,.18); }
+    .spotly-luxury-page .hy-spot { background: radial-gradient(circle, rgba(242,139,53,.22), transparent 68%); }
+    .spotly-luxury-page .hy-chip { border-color: rgba(242,139,53,.4); color: #FFA45E; }
+    .spotly-luxury-page .hy-gold { color: #F28B35 !important; }
+    .spotly-luxury-page .hy-book, .spotly-luxury-page .hy-side,
+    .spotly-luxury-page .vault-card, .spotly-luxury-page .tier-card { border-color: rgba(242,139,53,.22); }
+    .spotly-luxury-page .btn-primary, .spotly-luxury-page .hy-btn--gold { background: linear-gradient(135deg,#FFA45E,#F28B35); color:#17110B; }
+    .spotly-luxury-page .section-label, .spotly-luxury-page .text-gold { color:#F28B35; }
+    .spotly-luxury-page .site-footer { background:#0e0e0e; border-top:1px solid rgba(255,255,255,.08); }
+    .spotly-luxury-page .site-footer a:hover { color:#FFA45E; }
+    .spotly-luxury-page .hy-track span:nth-child(even) { color:#F28B35; }
+    .spotly-luxury-page .hy-ring, .spotly-luxury-page .hy-floor { --gold:#F28B35; }
+  </style>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="lx-dark spotly-luxury-page">
+
+  <!-- SPOTLY shared header (262 design) - built by assets/js/header.js -->
+  <header id="sp-header"></header>
+
+  <main id="mainContent">
+
+    <!-- =====================================================================
+         HERO (Home Luxury) - styles: assets/css/hero.css | behaviour: assets/js/hero.js
+         ===================================================================== -->
+    <section class="hy" id="luxuryHeroSection" aria-label="SPOTLY luxury parking hero">
+      <div class="hy-bg" aria-hidden="true">
+        <canvas class="hy-stars"></canvas>
+        <img class="hy-sky" src="../assets/images/skyline.png" alt="">
+        <div class="hy-word">SPOTLY</div>
+        <div class="hy-spot"></div>
+        <canvas class="hy-dust"></canvas>
+      </div>
+
+      <div class="hy-main">
+        <span class="hy-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 18M15 3l-3 18"/></svg>The Art of Premium Parking</span>
+        <h1 class="hy-title" aria-label="Where Every Vehicle Rests in Perfect Luxury.">
+          <span class="hy-line"><span>Where Every Vehicle</span></span>
+          <span class="hy-line"><span>Rests in <span class="hy-gold" style="display:inline">Perfect Luxury.</span></span></span>
+        </h1>
+        <p class="hy-text">Secure bays, indoor storage and dedicated care. Parking, elevated for the vehicles you love most.</p>
+        <div class="hy-cta">
+          <a class="hy-btn hy-btn--gold" href="#vaultSpecsSection">Reserve Your Space <svg class="hx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="hy-btn hy-btn--ghost" href="location.html"><svg class="hx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>View Locations</a>
+        </div>
+
+        <div class="hy-stage">
+          <div class="hy-ring" aria-hidden="true"></div>
+          <div class="hy-floor" aria-hidden="true"></div>
+          <div class="hy-car-wrap">
+            <img class="hy-car md" data-key="car" src="../assets/images/car-luxury-real.png" alt="Premium SUV in a luxury bay">
+            <img class="hy-car md" data-key="sedan" src="../assets/images/car-graphite.png" alt="Graphite luxury sedan">
+            <img class="hy-car md" data-key="classic" src="../assets/images/car-silver.png" alt="Silver classic sedan">
+            <img class="hy-car sm" data-key="bike" src="../assets/images/bike.svg" alt="Premium motorbike storage">
+            <img class="hy-car md" data-key="van" src="../assets/images/van.svg" alt="Van parking">
+            <img class="hy-car md" data-key="truck" src="../assets/images/truck.svg" alt="Truck parking">
+          </div>
+          <div class="hy-refl" aria-hidden="true"></div><div class="hy-sweep" aria-hidden="true"></div>
+          <div class="hy-side hy-side-a"><b>24/7</b><span>Convenient Access</span></div>
+          <div class="hy-side hy-side-b"><b>100%</b><span>Customer Focused</span></div>
+        </div>
+      </div>
+
+      <form class="hy-book" onsubmit="return false" aria-label="Check availability">
+        <div class="hy-field"><label for="hyLocation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Location</label>
+          <select id="hyLocation"><option value="any">Any location</option><option value="downtown">Downtown Grand Tower</option><option value="airport">Metro Airport Hub</option><option value="financial">Financial District Vault</option><option value="tech">Tech Park Smart Bay</option></select></div>
+        <div class="hy-field"><label for="hyDate"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Start Date</label>
+          <input type="date" id="hyDate"></div>
+        <div class="hy-field"><label for="hyVehicle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16V8h11l4 4h3v4M7 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm10 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Vehicle</label>
+          <select id="hyVehicle"><option value="car">Car</option><option value="sedan">Luxury Sedan</option><option value="classic">Classic Sedan</option><option value="bike">Bike</option><option value="van">Van</option><option value="truck">Truck</option></select></div>
+        <button class="hy-btn hy-btn--gold" id="hyCheck" type="button">Check Availability <svg class="hx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+
+      <div class="hy-marquee" aria-hidden="true"><div class="hy-track"><span>24/7 Access</span><span>Premium Vehicle Care</span><span>Secure Parking</span><span>Indoor Vehicle Storage</span><span>Bike Parking</span><span>Long-Term Storage</span><span>24/7 Access</span><span>Premium Vehicle Care</span><span>Secure Parking</span><span>Indoor Vehicle Storage</span><span>Bike Parking</span><span>Long-Term Storage</span></div></div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: WHITE-GLOVE CONCIERGE & VALET SUITE
+         ===================================================================== -->
+    <section class="site-section" id="conciergeSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Bespoke Management</span>
+          <h2 class="section-title">Parking & Vehicle Storage Services</h2>
+          <p class="section-subtitle">
+            From short visits to extended stays, SPOTLY offers organised parking for personal vehicles, two-wheelers and commercial fleets.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="luxury-card">
+            <img src="../assets/images/home2.1.avif"data-remote')" alt="Exotic car interior detailing" class="luxury-card-img">
+            <div class="luxury-card-body">
+              <span class="badge badge-orange" style="width:fit-content; margin-bottom:12px;">Automotive Care</span>
+              <h4>Convenient Facility Services</h4>
+              <p style="font-size:0.92rem; color:#a6a6a6;">Optional services at selected facilities include EV charging, wash areas, accessible bays and fleet support.</p>
+            </div>
+          </div>
+
+          <div class="luxury-card">
+            <img src="../assets/images/home2.2.jpg"data-remote')" alt="Porsche ready for airport delivery" class="luxury-card-img">
+            <div class="luxury-card-body">
+              <span class="badge badge-emerald" style="width:fit-content; margin-bottom:12px;">Enclosed Valet</span>
+              <h4>Airport & Transit Parking</h4>
+              <p style="font-size:0.92rem; color:#a6a6a6;">Park near airports and transport hubs with convenient access options for drop-off, pick-up and longer stays.</p>
+            </div>
+          </div>
+
+          <div class="luxury-card">
+            <img src="../assets/images/home2.3.jpg"data-remote')" alt="Supercar engine maintenance" class="luxury-card-img">
+            <div class="luxury-card-body">
+              <span class="badge badge-ruby" style="width:fit-content; margin-bottom:12px;">Mechanical Care</span>
+              <h4>Long-Term Vehicle Storage</h4>
+              <p style="font-size:0.92rem; color:#a6a6a6;">Choose a suitable storage duration and check the facility rules for vehicle preparation and access.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: CLIMATE & VAULT ENGINEERING SPECIFICATIONS
+         ===================================================================== -->
+    <section class="site-section" id="vaultSpecsSection">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Military Specs</span>
+          <h2 class="section-title">Designed for Everyday Parking</h2>
+          <p class="section-subtitle">
+            Our parking areas focus on practical bay layouts, safe circulation, clear signage and facility monitoring.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <div class="security-spec-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div class="spec-icon-box" style="background:rgba(242,101,34,0.15);">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg>
+            </div>
+            <div>
+              <h4 style="color:#ffffff;">50% Relative Humidity</h4>
+              <p style="font-size:0.88rem; color:#a6a6a6;">Covered and enclosed parking options are available at selected locations to help shelter vehicles from the weather.</p>
+            </div>
+          </div>
+
+          <div class="security-spec-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div class="spec-icon-box" style="background:rgba(242,101,34,0.15);">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path></svg>
+            </div>
+            <div>
+              <h4 style="color:#ffffff;">HEPA Air Filtration</h4>
+              <p style="font-size:0.88rem; color:#a6a6a6;">Clean, clearly marked bays and maintained access routes make parking easier for daily users and visitors.</p>
+            </div>
+          </div>
+
+          <div class="security-spec-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div class="spec-icon-box" style="background:rgba(242,101,34,0.15);">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>
+            </div>
+            <div>
+              <h4 style="color:#ffffff;">Novec 1230 Clean Agent</h4>
+              <p style="font-size:0.88rem; color:#a6a6a6;">Facility safety systems and emergency procedures are maintained according to each location’s operating requirements.</p>
+            </div>
+          </div>
+
+          <div class="security-spec-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div class="spec-icon-box" style="background:rgba(242,101,34,0.15);">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <div>
+              <h4 style="color:#ffffff;">Retina & Palm Access</h4>
+              <p style="font-size:0.88rem; color:#a6a6a6;">Entry controls, CCTV coverage and on-site teams at selected locations help protect parked vehicles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: SUPERCAR & COLLECTOR GALLERY SHOWCASE
+         ===================================================================== -->
+    <section class="site-section" id="gallerySection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Collector Fleet</span>
+          <h2 class="section-title">Parking for Every Vehicle Category</h2>
+          <p class="section-subtitle">
+            Explore parking spaces for bicycles, scooters, motorcycles, cars, SUVs, EVs, vans, buses, trucks, lorries, trailers and recreational vehicles.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="luxury-card">
+            <img src="../assets/images/home2.4.jpg"data-remote')" alt="Porsche GT3 RS in vault" class="luxury-card-img">
+            <div class="luxury-card-body">
+              <h4>Porsche 911 GT3 RS</h4>
+              <p style="font-size:0.85rem; color:#a6a6a6;">Vault Bay V-12 • CTEK Active • Monthly Track Preparation Program</p>
+            </div>
+          </div>
+
+          <div class="luxury-card">
+            <img src="../assets/images/home2.5.jpg"data-remote')" alt="Ferrari in illuminated showroom vault" class="luxury-card-img">
+            <div class="luxury-card-body">
+              <h4>Ferrari 812 Competizione</h4>
+              <p style="font-size:0.85rem; color:#a6a6a6;">Vault Bay V-04 • Nitrogen Tires • 24/7 Optical Camera Feed</p>
+            </div>
+          </div>
+
+          <div class="luxury-card">
+            <img src="../assets/images/home2.6.jpg"data-remote')" alt="Lamborghini in climate suite" class="luxury-card-img">
+            <div class="luxury-card-body">
+              <h4>Lamborghini Revuelto V12</h4>
+              <p style="font-size:0.85rem; color:#a6a6a6;">Vault Bay V-09 • Hybrid High-Voltage Maintenance • Custom Car Cover</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: VIP MEMBERSHIP VAULT TIERS
+         ===================================================================== -->
+    <section class="site-section" id="membershipTiersSection">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Tiered Privileges</span>
+          <h2 class="section-title">Choose Your Parking Plan</h2>
+          <p class="section-subtitle">
+            Compare hourly, daily, weekly and monthly options. Availability, access hours and included services vary by facility.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Tier 1 -->
+          <div class="pricing-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.1); color:#ffffff;">
+            <h3 style="color:#ffffff;">Daily Parking</h3>
+            <p style="color:#a6a6a6; font-size:0.9rem;">Ideal for single exotic sports cars & modern classics.</p>
+            <div class="pricing-price" style="color:#ffffff;">$490<span class="pricing-period">/mo</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Climate & Humidity Regulated (68°F / 50%)</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Continuous CTEK Battery Conditioning</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Breathable Tailored Dust Cover</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 24/7 Live Stream Cam Access</li>
+            </ul>
+            <a href="user-dashboard.html" class="btn btn-outline" style="color:#ffffff; border-color:rgba(255,255,255,0.2);">Apply for Suite</a>
+          </div>
+
+          <!-- Tier 2 (Featured) -->
+          <div class="pricing-card featured" style="background:#242424; border-color:var(--primary-orange); color:#ffffff;">
+            <span class="pricing-badge">Most Popular</span>
+            <h3 style="color:#ffffff;">Reserved Parking</h3>
+            <p style="color:#a6a6a6; font-size:0.9rem;">Reserved spaces with convenient access for regular parking needs.</p>
+            <div class="pricing-price" style="color:#ffffff;">$890<span class="pricing-period">/mo</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> All Daily Parking Privileges</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Private Frameless Glass Display Suite</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Monthly Engine Fluid Cycle & Warm-up</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 4 Free Airport Tarmac Valet Dispatches</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Monthly Swissvax Hand Wash & Detail</li>
+            </ul>
+            <a href="user-dashboard.html" class="btn btn-primary">Reserve Black Diamond</a>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="pricing-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.1); color:#ffffff;">
+            <h3 style="color:#ffffff;">Fleet & Long-Term Storage</h3>
+            <p style="color:#a6a6a6; font-size:0.9rem;">Flexible storage options for households and commercial fleets.</p>
+            <div class="pricing-price" style="color:#ffffff;">$1,450<span class="pricing-period">/mo</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Private 4-Car Locked Enclave with Lounge</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Unlimited Enclosed Flatbed Transports</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Dedicated Master Technician Assigned</li>
+              <li class="pricing-feature-item" style="color:#d6d6d6;"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Private Cigar & Espresso Member Salon</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline" style="color:#ffffff; border-color:rgba(255,255,255,0.2);">Inquire Privately</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: CONCOURS COLLECTOR TESTIMONIALS
+         ===================================================================== -->
+    <section class="site-section" id="collectorTestimonialsSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Proven Discretion</span>
+          <h2 class="section-title">Feedback from SPOTLY Customers</h2>
+          <p class="section-subtitle">
+            Our clientele includes pebble beach winners, motorsport drivers, and private collection curators.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div style="color:#F28B35; margin-bottom:14px;"><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg></div>
+            <p style="color:#d6d6d6; font-size:0.95rem; line-height:1.6; margin-bottom:20px;">
+              "The subterranean isolation and Novec fire suppression give me peace of mind that standard commercial garages simply cannot match. My GT3 Touring is always charged, detailed, and ready."
+            </p>
+            <strong style="display:block; color:#ffffff;">Harrison Montgomery</strong>
+            <span style="font-size:0.8rem; color:#a6a6a6;">FIA Historic Racing Competitor</span>
+          </div>
+
+          <div class="feature-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div style="color:#F28B35; margin-bottom:14px;"><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg></div>
+            <p style="color:#d6d6d6; font-size:0.95rem; line-height:1.6; margin-bottom:20px;">
+              "When I land at the executive terminal, my car is already parked curbside, air-conditioned, and warmed up. The level of concierge service rivals the world's best five-star hotels."
+            </p>
+            <strong style="display:block; color:#ffffff;">Claire Sterling</strong>
+            <span style="font-size:0.8rem; color:#a6a6a6;">Private Equity Managing Director</span>
+          </div>
+
+          <div class="feature-card" style="background:#1C1C1C; border-color:rgba(255,255,255,0.08); color:#ffffff;">
+            <div style="color:#F28B35; margin-bottom:14px;"><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg><svg class="ic ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.3 4.7a.6.6 0 0 0 .5.3l5.2.8a.6.6 0 0 1 .3 1l-3.8 3.7a.6.6 0 0 0-.2.5l.9 5.2a.6.6 0 0 1-.9.6l-4.6-2.4a.6.6 0 0 0-.6 0L6.9 20.2a.6.6 0 0 1-.9-.6l.9-5.2a.6.6 0 0 0-.2-.5L3 10.2a.6.6 0 0 1 .3-1l5.2-.8a.6.6 0 0 0 .5-.3z"/></svg></div>
+            <p style="color:#d6d6d6; font-size:0.95rem; line-height:1.6; margin-bottom:20px;">
+              "Maintaining 50% humidity is crucial for vintage Ferrari upholstery and rubber seals. SPOTLY's live telemetry dashboard allows me to inspect vault parameters from anywhere in the world."
+            </p>
+            <strong style="display:block; color:#ffffff;">Dr. Julian Rossi</strong>
+            <span style="font-size:0.8rem; color:#a6a6a6;">Vintage Concours Judge</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: PRIVATE TOUR & VAULT APPLICATION CTA
+         ===================================================================== -->
+    <section class="site-section" id="luxuryCtaSection" style="background: radial-gradient(circle at 50% 50%, #2c2c2c 0%, #0a0a0a 100%);">
+      <div class="section-container" style="text-align:center; max-width:820px;">
+        <span class="luxury-gold-tag">Strict Discretion Ensured</span>
+        <h2 style="font-size:3rem; color:#ffffff; margin-bottom:20px;">
+          Explore a SPOTLY Parking Facility
+        </h2>
+        <p style="color:#a6a6a6; font-size:1.15rem; margin-bottom:35px; line-height:1.6;">
+          Contact our team to ask about vehicle eligibility, bay dimensions, access arrangements, monthly plans and facility visits.
+        </p>
+        <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-primary btn-lg">Schedule Private Tour →</a>
+          <a href="user-dashboard.html" class="btn btn-secondary btn-lg" style="background:rgba(255,255,255,0.08); color:#ffffff; border-color:rgba(255,255,255,0.15);">Check Vault Bay Availability</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Universal Auth Modal -->
+  <div class="modal-overlay" id="authModalOverlay">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="authModalClose"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div style="padding: 36px 30px;">
+        <div style="text-align:center; margin-bottom:24px;">
+          <div class="brand-logo" style="justify-content:center; margin-bottom:12px;">
+            <div class="brand-icon-box"><div class="brand-icon-p">P</div></div>
+            <div class="brand-name"><span class="brand-spot">SPOT</span><span class="brand-ly">LY</span></div>
+          </div>
+          <h3>Sign In to SPOTLY</h3>
+        </div>
+        <div class="auth-nav-tabs">
+          <button class="auth-tab-btn active" data-target="loginTabPane" type="button">Sign In</button>
+          <button class="auth-tab-btn" data-target="signupTabPane" type="button">Create Account</button>
+        </div>
+        <div class="auth-form-view" id="loginTabPane">
+          <form id="loginForm">
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="name@domain.com" required value="vip@spotly.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="••••••••" required value="vipvault2026">
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:14px;">Sign In to Vault →</button>
+          </form>
+        </div>
+        <div class="auth-form-view" id="signupTabPane" style="display:none;">
+          <form id="signupForm">
+            <div class="form-group"><label class="form-label">Full Name</label><input type="text" class="form-control" placeholder="Julian Rossi" required></div>
+            <div class="form-group"><label class="form-label">Email Address</label><input type="email" class="form-control" placeholder="julian@domain.com" required></div>
+            <div class="form-group"><label class="form-label">Vehicle Make & Model</label><input type="text" class="form-control" placeholder="e.g. Ferrari 812" required></div>
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:14px;">Apply for Vault Membership →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

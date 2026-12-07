@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A0A0A">
+    <meta name="description" content="Contact SPOTLY for parking plans, monthly passes and vehicle storage enquiries.">
+    <title>SPOTLY | Contact Us</title>
+
+    <!-- Apply saved theme before first paint (no flash) -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome (footer + social icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS: global (+ header, heroes, contact) -> theme -> rtl -->
+
+    <!-- JS: RTL, main, header, heroes, contact -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+
+<body class="cn-page">
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+</svg>
+
+<!-- Header is injected by script.js -->
+<header id="sp-header"></header>
+
+<main>
+
+    <!-- ================= BANNER ================= -->
+    <section class="cn-banner" id="top" aria-label="Contact Us">
+
+        <div class="cn-bg" aria-hidden="true">
+            <i class="cn-blob cn-blob-1"></i>
+            <i class="cn-blob cn-blob-2"></i>
+            <div class="cn-grid"></div>
+            <img class="cn-skyline" src="../assets/images/skyline.png" alt="">
+            <div class="cn-word">CONTACT</div>
+            <div class="cn-dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="pv-container cn-banner-wrap">
+
+            <div class="cn-banner-copy">
+                <nav class="cn-crumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <svg class="cn-ico"><use href="#i-chev"/></svg>
+                    <span aria-current="page">Contact Us</span>
+                </nav>
+
+                <h1 class="cn-title">
+                    <span class="cn-w" style="--i:0">Let's</span>
+                    <span class="cn-w" style="--i:1">Talk</span>
+                    <span class="cn-w cn-gradient" style="--i:2">Parking.</span>
+                </h1>
+
+                <p class="cn-lead">
+                    Questions about plans, monthly passes or vehicle storage? Tell us what
+                    you need and our team will help you find the perfect space.
+                </p>
+
+                <div class="cn-banner-cta">
+                    <a href="#contact-form" class="sp-btn sp-btn--primary">
+                        Send a Message
+                        <svg class="sp-hero-icon sp-arrow"><use href="#i-arrow"/></svg>
+                    </a>
+                    <!-- EDIT: replace with your real phone number -->
+                    <a href="tel:+000000000000" class="sp-btn sp-btn--ghost">
+                        <svg class="sp-hero-icon"><use href="#i-phone"/></svg>
+                        Call Us
+                    </a>
+                </div>
+            </div>
+
+            <!-- floating glass chips -->
+            <div class="cn-chips" aria-hidden="true">
+                <div class="cn-chip cn-chip-a"><span class="cn-chip-ico"><svg class="cn-ico"><use href="#i-mail"/></svg></span><span><strong>hello@spotly.com</strong><small>We reply fast</small></span></div>
+                <div class="cn-chip cn-chip-b"><span class="cn-chip-ico ok"><svg class="cn-ico"><use href="#i-shield"/></svg></span><span><strong>24/7 Secure Access</strong><small>Monitored round the clock</small></span></div>
+                <div class="cn-chip cn-chip-c"><span class="cn-chip-ico"><svg class="cn-ico"><use href="#i-pin"/></svg></span><span><strong>Prime Locations</strong><small>Close to where you go</small></span></div>
+            </div>
+        </div>
+
+        <!-- animated road + passing car -->
+        <div class="cn-road" aria-hidden="true">
+            <div class="cn-car">
+                <span class="cn-beam"></span>
+                <img src="../assets/images/car-luxury-real.png" alt="" width="2168" height="725">
+                <span class="cn-car-shadow"></span>
+            </div>
+            <div class="cn-asphalt"><i></i></div>
+        </div>
+    </section>
+
+    <!-- ================= INFO CARDS ================= -->
+    <section class="pv-section cn-cards-sec">
+        <div class="pv-container">
+            <div class="cn-cards">
+
+                <article class="cn-card cn-reveal">
+                    <span class="cn-card-ico"><svg class="cn-ico"><use href="#i-phone"/></svg></span>
+                    <h3>Call Us</h3>
+                    <p>Speak with our team about plans and availability.</p>
+                    <!-- EDIT: real phone number -->
+                    <a href="tel:+000000000000" class="cn-card-link">+00 000 000 0000 <svg class="cn-ico cn-arrow"><use href="#i-arrow"/></svg></a>
+                </article>
+
+                <article class="cn-card cn-reveal" style="--d:.08s">
+                    <span class="cn-card-ico"><svg class="cn-ico"><use href="#i-mail"/></svg></span>
+                    <h3>Email Us</h3>
+                    <p>Send your requirement and we'll get back to you.</p>
+                    <a href="mailto:hello@spotly.com" class="cn-card-link">hello@spotly.com <svg class="cn-ico cn-arrow"><use href="#i-arrow"/></svg></a>
+                </article>
+
+                <article class="cn-card cn-reveal" style="--d:.16s">
+                    <span class="cn-card-ico"><svg class="cn-ico"><use href="#i-pin"/></svg></span>
+                    <h3>Visit Us</h3>
+                    <p>Drop by any of our facilities and see the space first.</p>
+                    <!-- EDIT: real address -->
+                    <a href="location.html" class="cn-card-link">Your street address, City <svg class="cn-ico cn-arrow"><use href="#i-arrow"/></svg></a>
+                </article>
+
+                <article class="cn-card cn-reveal" style="--d:.24s">
+                    <span class="cn-card-ico"><svg class="cn-ico"><use href="#i-clock"/></svg></span>
+                    <h3>Open Hours</h3>
+                    <p>Gate access is available around the clock.</p>
+                    <!-- EDIT: real office hours -->
+                    <span class="cn-card-link static"><b class="cn-live"></b> Office: Mon - Sat, 9am - 6pm</span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FORM + MAP ================= -->
+    <section class="pv-section cn-main-sec" id="contact-form">
+        <div class="pv-container">
+            <div class="cn-main">
+
+                <!-- form -->
+                <div class="cn-form-wrap cn-reveal">
+                    <span class="cn-eyebrow"><i></i>GET IN TOUCH</span>
+                    <h2 class="cn-h2">Send us a <span class="cn-gradient">message</span></h2>
+                    <p class="cn-sub">Fill in the form and we'll respond as soon as we can.</p>
+
+                    <form class="cn-form" id="cn-form" novalidate>
+
+                        <div class="cn-row">
+                            <div class="cn-field">
+                                <input type="text" id="cn-name" name="name" placeholder=" " autocomplete="name" required>
+                                <label for="cn-name">Full name *</label>
+                                <small class="cn-err" data-for="cn-name"></small>
+                            </div>
+                            <div class="cn-field">
+                                <input type="email" id="cn-email" name="email" placeholder=" " autocomplete="email" required>
+                                <label for="cn-email">Email address *</label>
+                                <small class="cn-err" data-for="cn-email"></small>
+                            </div>
+                        </div>
+
+                        <div class="cn-field">
+                            <input type="tel" id="cn-phone" name="phone" placeholder=" " autocomplete="tel">
+                            <label for="cn-phone">Phone number (optional)</label>
+                            <small class="cn-err" data-for="cn-phone"></small>
+                        </div>
+
+                        <fieldset class="cn-topics">
+                            <legend>What are you interested in?</legend>
+                            <label><input type="radio" name="topic" value="Parking plan" checked><span>Parking Plan</span></label>
+                            <label><input type="radio" name="topic" value="Monthly pass"><span>Monthly Pass</span></label>
+                            <label><input type="radio" name="topic" value="Vehicle storage"><span>Vehicle Storage</span></label>
+                            <label><input type="radio" name="topic" value="Something else"><span>Something Else</span></label>
+                        </fieldset>
+
+                        <div class="cn-field">
+                            <textarea id="cn-msg" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="cn-msg">Your message *</label>
+                            <small class="cn-err" data-for="cn-msg"></small>
+                        </div>
+
+                        <label class="cn-consent">
+                            <input type="checkbox" id="cn-consent" required>
+                            <span class="cn-box"><svg class="cn-ico"><use href="#i-check"/></svg></span>
+                            <span>I agree to be contacted about my enquiry.</span>
+                        </label>
+                        <small class="cn-err" data-for="cn-consent"></small>
+
+                        <button type="submit" class="sp-btn sp-btn--primary cn-submit">
+                            <span class="cn-submit-label">Send Message</span>
+                            <svg class="sp-hero-icon sp-arrow"><use href="#i-send"/></svg>
+                            <span class="cn-spin" aria-hidden="true"></span>
+                        </button>
+                    </form>
+
+                    <!-- success state -->
+                    <div class="cn-success" id="cn-success" role="status" aria-live="polite" hidden>
+                        <span class="cn-success-ring"><svg class="cn-ico"><use href="#i-check"/></svg></span>
+                        <h3>Message sent!</h3>
+                        <p>Thank you for reaching out. Our team will get back to you shortly.</p>
+                        <button type="button" class="sp-btn sp-btn--ghost" id="cn-again">Send another message</button>
+                    </div>
+                </div>
+
+                <!-- side: map + details -->
+                <aside class="cn-side">
+
+                    <div class="cn-map cn-reveal" style="--d:.1s">
+                        <svg class="cn-map-svg" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                            <rect class="m-land" width="600" height="420"/>
+                            <path class="m-park" d="M40 60h130v90H40zM430 270h130v110H430z"/>
+                            <path class="m-water" d="M0 330c90-30 150 30 250 0s140-50 220-20 90 40 130 30v80H0z"/>
+                            <g class="m-road-wide">
+                                <path d="M0 200h600"/><path d="M300 0v420"/><path d="M0 90l600 120"/>
+                            </g>
+                            <g class="m-road">
+                                <path d="M100 0v330"/><path d="M200 0v420"/><path d="M420 0v420"/><path d="M520 0v300"/>
+                                <path d="M0 130h600"/><path d="M0 270h600"/><path d="M0 40h400"/>
+                            </g>
+                            <path class="m-route" d="M100 330V200h200V90"/>
+                            <g class="m-pin" transform="translate(300 90)">
+                                <circle class="m-pulse" r="16"/><circle class="m-pulse d2" r="16"/>
+                                <path d="M-11 -14 L0 2 L11 -14 Z"/>
+                                <circle class="m-pin-head" cy="-22" r="16"/>
+                                <circle class="m-pin-core" cy="-22" r="5.5"/>
+                            </g>
+                        </svg>
+
+                        <div class="cn-map-card">
+                            <div>
+                                <strong>SPOTLY Main Facility</strong>
+                                <small>Open for access 24/7</small>
+                            </div>
+                            <!-- EDIT: replace with your Google Maps link -->
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=parking" target="_blank" rel="noopener" class="cn-dir">
+                                <svg class="cn-ico"><use href="#i-nav"/></svg> Directions
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="cn-info cn-reveal" style="--d:.2s">
+                        <div class="cn-info-row">
+                            <span class="cn-info-ico"><svg class="cn-ico"><use href="#i-clock"/></svg></span>
+                            <div><strong>Fast replies</strong><small>We aim to respond within one business day.</small></div>
+                        </div>
+                        <div class="cn-info-row">
+                            <span class="cn-info-ico"><svg class="cn-ico"><use href="#i-shield"/></svg></span>
+                            <div><strong>Your details stay private</strong><small>We only use them to answer your enquiry.</small></div>
+                        </div>
+                        <div class="cn-social">
+                            <span>Follow us</span>
+                            <!-- EDIT: real social links -->
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="pv-section cn-faq-sec">
+        <div class="pv-container">
+            <div class="cn-head cn-reveal">
+                <span class="cn-eyebrow"><i></i>QUICK ANSWERS</span>
+                <h2 class="cn-h2">Frequently asked <span class="cn-gradient">questions</span></h2>
+            </div>
+
+            <div class="cn-faq">
+                <div class="cn-qa cn-reveal open">
+                    <button type="button" class="cn-q" aria-expanded="true"><span>How do I reserve a parking space?</span><span class="cn-plus"><svg class="cn-ico"><use href="#i-plus"/></svg></span></button>
+                    <div class="cn-a"><div><p>Choose a plan on the Parking Plans page, or send us a message here with your vehicle type and preferred location and we'll set it up with you.</p></div></div>
+                </div>
+                <div class="cn-qa cn-reveal" style="--d:.06s">
+                    <button type="button" class="cn-q" aria-expanded="false"><span>Can I visit a facility before booking?</span><span class="cn-plus"><svg class="cn-ico"><use href="#i-plus"/></svg></span></button>
+                    <div class="cn-a"><div><p>Yes. Get in touch and we'll arrange a time for you to see the space, the security and the access arrangements first-hand.</p></div></div>
+                </div>
+                <div class="cn-qa cn-reveal" style="--d:.12s">
+                    <button type="button" class="cn-q" aria-expanded="false"><span>Do you offer monthly passes and long-term storage?</span><span class="cn-plus"><svg class="cn-ico"><use href="#i-plus"/></svg></span></button>
+                    <div class="cn-a"><div><p>We offer flexible options from short stays to monthly passes and long-term storage. Tell us how long you need the space and we'll recommend the best fit.</p></div></div>
+                </div>
+                <div class="cn-qa cn-reveal" style="--d:.18s">
+                    <button type="button" class="cn-q" aria-expanded="false"><span>How quickly will I get a reply?</span><span class="cn-plus"><svg class="cn-ico"><use href="#i-plus"/></svg></span></button>
+                    <div class="cn-a"><div><p>We aim to reply within one business day. For anything urgent, please call us directly.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="pv-section cn-cta-sec">
+        <div class="pv-container">
+            <div class="cn-cta cn-reveal">
+                <div class="cn-cta-glow" aria-hidden="true"></div>
+                <div class="cn-cta-copy">
+                    <h2 class="cn-h2">Ready to park <span class="cn-gradient">smarter?</span></h2>
+                    <p>Explore our plans and find the space that fits your vehicle and your schedule.</p>
+                </div>
+                <div class="cn-cta-btns">
+                    <a href="parking%20plans.html" class="sp-btn sp-btn--primary">View Parking Plans <svg class="sp-hero-icon sp-arrow"><use href="#i-arrow"/></svg></a>
+                    <a href="pricing.html" class="sp-btn sp-btn--ghost">See Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

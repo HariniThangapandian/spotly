@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing & Plans | SPOTLY Guaranteed Rates & Monthly Passes</title>
+  <meta name="description" content="Transparent, predictable parking rates with zero surge pricing. Calculate your exact parking cost with our interactive pricing tool.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- SPOTLY shared header (262 design) - built by assets/js/header.js -->
+  <header id="sp-header"></header>
+
+  <main id="mainContent">
+
+    <!-- =====================================================================
+         SECTION 1: PRICING HERO
+         ===================================================================== -->
+    <section class="pb-banner" id="pricingHeroSection" aria-label="Pricing">
+
+        <div class="pb-bg" aria-hidden="true">
+            <i class="pb-blob pb-blob-1"></i><i class="pb-blob pb-blob-2"></i>
+            <div class="pb-grid"></div>
+            <img class="pb-skyline" src="../assets/images/skyline.png" alt="">
+            <div class="pb-word">PRICING</div>
+            <div class="pb-dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="pb-wrap">
+            <div class="pb-copy">
+                <nav class="pb-crumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">Pricing</span>
+                </nav>
+                <span class="pb-eyebrow">Guaranteed Transparent Rates</span>
+                <h1 class="pb-title">
+                    <span class="pb-w" style="--i:0">Clear</span>
+                    <span class="pb-w" style="--i:1">Pricing</span>
+                    <span class="pb-w" style="--i:2">with</span>
+                    <span class="pb-w pb-gradient" style="--i:3">Zero</span>
+                    <span class="pb-w pb-gradient" style="--i:4">Hidden</span>
+                    <span class="pb-w pb-gradient" style="--i:5">Surge</span>
+                    <span class="pb-w pb-gradient" style="--i:6">Fees</span>
+                </h1>
+                <p class="pb-lead">
+                    Whether parking for 2 hours during an executive meeting or securing a 12-month climate-controlled storage suite, our rates remain fixed and predictable.
+                </p>
+                <div class="pb-cta">
+                    <a href="#calculatorSection" class="pb-btn pb-btn--primary">Try Rate Calculator <svg class="pb-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    <a href="#tiersSection" class="pb-btn pb-btn--ghost">View Core Monthly Tiers</a>
+                </div>
+            </div>
+
+            <div class="pb-stage" data-pb-stage="pricing" aria-hidden="true"></div>
+        </div>
+<!-- animated road: car, truck, scooter and cycle
+             EDIT: replace each dummy image URL below with your own.
+             If a URL fails to load, a built-in placeholder is shown instead. -->
+        
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: DYNAMIC INTERACTIVE RATE CALCULATOR
+         ===================================================================== -->
+    <section class="site-section" id="calculatorSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Instant Estimator</span>
+          <h2 class="section-title">Interactive Rate Calculator</h2>
+          <p class="section-subtitle">
+            Adjust your vehicle type, hours, and optional concierge add-ons to see your live estimated total.
+          </p>
+        </div>
+
+        <div class="calc-card" style="max-width:850px; margin:0 auto;">
+          <div class="calc-row">
+            <div class="calc-slider-box">
+              <label class="form-label">Vehicle Type</label>
+              <select id="calcVehicleType" class="form-control">
+                <option value="sedan">Sedan / Compact ($5.00/hr base)</option>
+                <option value="suv">Full SUV / Truck ($7.00/hr base)</option>
+                <option value="luxury">Luxury / Exotic ($12.00/hr base)</option>
+                <option value="rv">RV / Trailer ($16.00/hr base)</option>
+              </select>
+            </div>
+
+            <div class="calc-slider-box">
+              <label class="form-label">
+                Parking Duration: <strong id="calcDurationValue" style="color:var(--primary-orange);">4 Hours</strong>
+              </label>
+              <input type="range" id="calcDurationSlider" min="1" max="24" value="4" class="calc-range" style="margin-top:12px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--text-muted); margin-top:4px;">
+                <span>1 Hour</span>
+                <span>12 Hours</span>
+                <span>24 Hours (Full Day)</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-bottom:24px;">
+            <label class="form-label" style="margin-bottom:10px; display:block;">Select Optional Concierge Add-Ons</label>
+            <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;">
+              <label style="display:flex; align-items:center; gap:8px; padding:12px; background:var(--bg-surface); border:1px solid var(--border-light); border-radius:var(--radius-md); cursor:pointer;">
+                <input type="checkbox" id="calcValetCheck">
+                <span>VIP Valet Express Check-in (+ $15.00)</span>
+              </label>
+              <label style="display:flex; align-items:center; gap:8px; padding:12px; background:var(--bg-surface); border:1px solid var(--border-light); border-radius:var(--radius-md); cursor:pointer;">
+                <input type="checkbox" id="calcDetailCheck">
+                <span>Exterior Hand Wash & Wheel Detail (+ $35.00)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="calc-output-box">
+            <div>
+              <span style="font-size:0.85rem; color:var(--text-muted); text-transform:uppercase; font-weight:700;">Calculated Estimate (Taxes Included)</span>
+              <div id="calcOutputTotal" style="font-size:2.8rem; font-family:var(--font-heading); font-weight:800; color:var(--primary-orange); line-height:1;">$20.00</div>
+            </div>
+            <a href="user-dashboard.html" class="btn btn-primary btn-lg">Lock in this Rate →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: CORE PRICING TIERS
+         ===================================================================== -->
+    <section class="site-section" id="tiersSection">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Flexible Subscriptions</span>
+          <h2 class="section-title">Core Parking & Storage Plans</h2>
+          <p class="section-subtitle">
+            Cancel anytime with zero cancellation penalties. All plans include 24/7 ANPR access and app management.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <!-- Tier 1 -->
+          <div class="pricing-card">
+            <h3>Hourly Transit</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted);">For quick business meetings and downtown dining.</p>
+            <div class="pricing-price">$4.50<span class="pricing-period">/hr</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Instant ANPR Gate Pass</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Pay-by-the-minute billing</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> In-app digital receipt</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 24/7 CCTV surveillance</li>
+            </ul>
+            <a href="user-dashboard.html" class="btn btn-outline">Park Now</a>
+          </div>
+
+          <!-- Tier 2 -->
+          <div class="pricing-card">
+            <h3>Weekly Explorer</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted);">Perfect for business travelers and vacation parking.</p>
+            <div class="pricing-price">$89<span class="pricing-period">/wk</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Unlimited in-and-out access</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Guaranteed bay near terminal</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free 24/7 airport shuttle</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Complimentary tire top-up</li>
+            </ul>
+            <a href="user-dashboard.html" class="btn btn-outline">Book Week Pass</a>
+          </div>
+
+          <!-- Tier 3: Featured -->
+          <div class="pricing-card featured">
+            <span class="pricing-badge">Best Value</span>
+            <h3>Monthly Dedicated</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted);">Your personalized reserved bay with name signage.</p>
+            <div class="pricing-price">$189<span class="pricing-period">/mo</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Guaranteed Reserved Bay 24/7</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 2 Registered Vehicles allowed</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 4 Free Monthly Guest Passes</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free EV Trickle connection</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Corporate receipt integration</li>
+            </ul>
+            <a href="user-dashboard.html" class="btn btn-primary">Reserve Monthly Bay</a>
+          </div>
+
+          <!-- Tier 4 -->
+          <div class="pricing-card">
+            <h3>Long-Term Storage</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted);">Extended parking and storage for vehicles that need a reserved space.</p>
+            <div class="pricing-price">$450<span class="pricing-period">/mo</span></div>
+            <ul class="pricing-feature-list">
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Covered &amp; Enclosed Bays</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Optional EV Charging</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Controlled Facility Access</li>
+              <li class="pricing-feature-item"><svg class="ic ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Convenient Vehicle Entry</li>
+            </ul>
+            <a href="home-2.html" class="btn btn-outline">View Vault Plan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: ENTERPRISE & COMMUTER FLEET DISCOUNTS
+         ===================================================================== -->
+    <section class="site-section" id="discountsSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Group Advantages</span>
+          <h2 class="section-title">Corporate & Commuter Volume Discounts</h2>
+          <p class="section-subtitle">
+            Companies, medical centers, and government institutions save significantly through unified billing accounts.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-card">
+            <span class="badge badge-emerald" style="width:fit-content; margin-bottom:12px;">15% Off</span>
+            <h4>Small Team (5-15 Spaces)</h4>
+            <p style="font-size:0.9rem;">Consolidated monthly invoice, employee digital invite links, and central admin plate management.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="badge badge-orange" style="width:fit-content; margin-bottom:12px;">25% Off</span>
+            <h4>Corporate Campus (16-50 Spaces)</h4>
+            <p style="font-size:0.9rem;">Designated reserved floor section, branded signages, priority EV chargers, and dedicated account manager.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="badge badge-ruby" style="width:fit-content; margin-bottom:12px;">Custom Volume</span>
+            <h4>Enterprise Fleet (50+ Spaces)</h4>
+            <p style="font-size:0.9rem;">Custom API integration with corporate SAP/Workday, custom gate barrier reader installation, and audit trails.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: THE SPOTLY VALUE GUARANTEE
+         ===================================================================== -->
+    <section class="site-section gx-section" id="guaranteeSection">
+      <div class="gx-deco" aria-hidden="true"><i></i><i></i></div>
+      <div class="section-container">
+        <div class="section-header gx-head">
+          <span class="section-tag">Our Promise</span>
+          <h2 class="section-title">The Six-Point <em class="gx-accent">SPOTLY Guarantee</em></h2>
+          <p class="section-subtitle">
+            Every dollar you spend is protected by industry-leading terms designed for your peace of mind.
+          </p>
+        </div>
+
+        <div class="gx-grid">
+          <article class="gx-card" data-anim="fade-up" data-anim-delay="0">
+            <span class="gx-badge" data-anim="zoom-in" data-anim-delay="2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div class="gx-media"><img src="../assets/images/home2.1.avif" alt="Aerial view of a SPOTLY parking facility" loading="lazy" decoding="async"></div>
+            <div class="gx-body">
+              <h3 class="gx-title">Zero Surge Pricing</h3>
+              <p class="gx-text">Rain, snow, or concerts—our published rates never artificially double when demand spikes.</p>
+              <a class="gx-btn" href="#calculatorSection">See Our Rates <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="gx-card" data-anim="fade-up" data-anim-delay="1">
+            <span class="gx-badge" data-anim="zoom-in" data-anim-delay="3"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div class="gx-media"><img src="../assets/images/home2.2.jpg" alt="Gated entrance with ticket booth" loading="lazy" decoding="async"></div>
+            <div class="gx-body">
+              <h3 class="gx-title">100% Free Cancellations</h3>
+              <p class="gx-text">Cancel anytime up to 2 hours prior to arrival with instant, penalty-free refunds to your card.</p>
+              <a class="gx-btn" href="#faqSection">Cancel Anytime <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="gx-card" data-anim="fade-up" data-anim-delay="2">
+            <span class="gx-badge" data-anim="zoom-in" data-anim-delay="4"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></span>
+            <div class="gx-media"><img src="../assets/images/park1.jpeg" alt="Clearly marked empty parking bays" loading="lazy" decoding="async"></div>
+            <div class="gx-body">
+              <h3 class="gx-title">Guaranteed Bay Hold</h3>
+              <p class="gx-text">When you reserve, your space is locked. If your bay is ever blocked, we refund 200% of your stay.</p>
+              <a class="gx-btn" href="user-dashboard.html">Reserve a Bay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="gx-card" data-anim="fade-up" data-anim-delay="0">
+            <span class="gx-badge" data-anim="zoom-in" data-anim-delay="2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+            <div class="gx-media"><img src="../assets/images/home2.5.jpg" alt="Modern multi-storey parking building" loading="lazy" decoding="async"></div>
+            <div class="gx-body">
+              <h3 class="gx-title">Automated Invoicing</h3>
+              <p class="gx-text">Download PDF tax receipts instantly from your dashboard or forward them directly to Expensify.</p>
+              <a class="gx-btn" href="#faqSection">Get Receipts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="gx-card" data-anim="fade-up" data-anim-delay="1">
+            <span class="gx-badge" data-anim="zoom-in" data-anim-delay="3"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span>
+            <div class="gx-media"><img src="../assets/images/park3.3.avif" alt="Electric vehicle plug charging a car" loading="lazy" decoding="async"></div>
+            <div class="gx-body">
+              <h3 class="gx-title">Fair kWh EV Pricing</h3>
+              <p class="gx-text">No markup on grid electricity rates. Pay transparent local utility cost per kilowatt-hour.</p>
+              <a class="gx-btn" href="parking%20plans.html">View EV Bays <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="gx-card" data-anim="fade-up" data-anim-delay="2">
+            <span class="gx-badge" data-anim="zoom-in" data-anim-delay="4"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+            <div class="gx-media"><img src="../assets/images/park3.2.avif" alt="Well-lit secure parking garage" loading="lazy" decoding="async"></div>
+            <div class="gx-body">
+              <h3 class="gx-title">$50M Security Insurance</h3>
+              <p class="gx-text">All stored and parked vehicles are backed by comprehensive third-party institutional insurance.</p>
+              <a class="gx-btn" href="contact.html">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: BILLING & FAQ ACCORDION
+         ===================================================================== -->
+    <section class="site-section" id="faqSection" style="background:var(--bg-surface-alt);">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Common Inquiries</span>
+          <h2 class="section-title">Frequently Asked Billing Questions</h2>
+          <p class="section-subtitle">
+            Need clarification on passes, cancellations, or payment methods? Find answers below.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="feature-card">
+            <h4>Can I swap vehicles on a monthly pass?</h4>
+            <p style="font-size:0.92rem;">Yes. In your Customer Dashboard, you can register up to 3 license plates and set one as active at any time with one click.</p>
+          </div>
+
+          <div class="feature-card">
+            <h4>How do I download tax receipts?</h4>
+            <p style="font-size:0.92rem;">Log into the Customer Dashboard and navigate to "Payment History". Click "View / Print Receipt" on any completed booking for an instant PDF.</p>
+          </div>
+
+          <div class="feature-card">
+            <h4>Are there long-term lease lock-ins?</h4>
+            <p style="font-size:0.92rem;">None. Monthly passes auto-renew month-to-month and can be paused or cancelled anytime before the next billing cycle begins.</p>
+          </div>
+
+          <div class="feature-card">
+            <h4>What payment methods are supported?</h4>
+            <p style="font-size:0.92rem;">We accept all major credit/debit cards (Visa, MasterCard, Amex), Apple Pay, Google Pay, ACH bank transfers, and corporate invoicing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: RISK-FREE TRIAL CTA
+         ===================================================================== -->
+    <section class="site-section" id="pricingCtaSection" style="background:linear-gradient(135deg, #1C1C1C 0%, #2e2e2e 100%); color:#ffffff;">
+      <div class="section-container" style="text-align:center; max-width:820px;">
+        <span class="badge badge-orange" style="margin-bottom:16px;">Try SPOTLY Risk-Free</span>
+        <h2 style="font-size:2.8rem; color:#ffffff; margin-bottom:18px;">
+          Lock In Guaranteed Parking Today
+        </h2>
+        <p style="color:#a6a6a6; font-size:1.1rem; margin-bottom:30px;">
+          Reserve your first parking slot or monthly pass in under 2 minutes. Experience what stress-free urban parking feels like.
+        </p>
+        <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+          <a href="user-dashboard.html" class="btn btn-primary btn-lg">Reserve Guaranteed Bay →</a>
+          <a href="location.html" class="btn btn-secondary btn-lg" style="background:rgba(255,255,255,0.08); color:#ffffff; border-color:rgba(255,255,255,0.15);">Find Nearby Location</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Universal Auth Modal -->
+  <div class="modal-overlay" id="authModalOverlay">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="authModalClose"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div style="padding:36px 30px;">
+        <div style="text-align:center; margin-bottom:20px;">
+          <h3>Sign In to SPOTLY</h3>
+        </div>
+        <form id="loginForm">
+          <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-control" required value="customer@spotly.com"></div>
+          <div class="form-group"><label class="form-label">Password</label><input type="password" class="form-control" required value="spotly2026"></div>
+          <button type="submit" class="btn btn-primary" style="width:100%; margin-top:14px;">Sign In →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

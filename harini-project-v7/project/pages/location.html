@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<script id="spotly-preference-bootstrap">
+(function () {
+  var root = document.documentElement;
+  try {
+    var theme = localStorage.getItem('spotly_theme');
+    var direction = localStorage.getItem('spotly_direction');
+    root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+    root.setAttribute('dir', direction === 'rtl' ? 'rtl' : 'ltr');
+  } catch (e) {
+    root.setAttribute('data-theme', 'dark');
+    root.setAttribute('dir', 'ltr');
+  }
+})();
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A0A0A">
+    <meta name="description" content="Find a SPOTLY parking lot or vehicle storage facility across the USA. Space for cycles, scooters, bikes, cars, vans, trucks and lorries.">
+    <title>SPOTLY | Locations</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+
+<body class="lc-page">
+
+<header id="sp-header"></header>
+
+<main>
+
+    <!-- =============== 1. BANNER =============== -->
+    <section class="pb-banner" id="top" aria-label="USA parking locations">
+
+        <div class="pb-bg" aria-hidden="true">
+            <i class="pb-blob pb-blob-1"></i><i class="pb-blob pb-blob-2"></i>
+            <div class="pb-grid"></div>
+            <img class="pb-skyline" src="../assets/images/skyline.png" alt="">
+            <div class="pb-word">LOCATIONS</div>
+            <div class="pb-dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="pb-wrap">
+            <div class="pb-copy">
+                <nav class="pb-crumbs" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span aria-current="page">Locations</span>
+                </nav>
+                <span class="pb-eyebrow">Parking &amp; storage across the USA</span>
+                <h1 class="pb-title pb-title--long">
+                    <span class="pb-w" style="--i:0">A</span> <span class="pb-w" style="--i:1">safe</span> <span class="pb-w" style="--i:2">spot</span> <span class="pb-w" style="--i:3">for</span> <span class="pb-w" style="--i:4">every</span> <span class="pb-w" style="--i:5">vehicle</span> <br><span class="pb-w" style="--i:6">in</span>
+                    <span class="lc-rotator" id="lc-rotator" aria-live="polite"><span class="pb-gradient">New York</span></span>
+                </h1>
+                <p class="pb-lead">
+                    From a commuter cycle to a 40-ft lorry, SPOTLY facilities keep every vehicle covered, monitored and ready the moment you are. Search your city or ZIP code to find the closest one.
+                </p>
+                <div class="pb-extra">
+                    <form class="lc-search" id="lc-search" role="search" aria-label="Find a facility">
+                        <label class="lc-field">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <input type="text" id="lc-q" placeholder="Search city, state or ZIP code" autocomplete="off" aria-label="City, state or ZIP code">
+                        </label>
+                        <button type="submit" class="lc-btn lc-btn-primary">Find Parking <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    </form>
+                    <ul class="lc-mini-stats">
+                        <li><strong data-count="52">0</strong><span>US locations</span></li>
+                        <li><strong data-count="14800" data-suffix="+">0</strong><span>Secure bays</span></li>
+                        <li><strong data-count="24" data-suffix="/7">0</strong><span>Access &amp; CCTV</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pb-stage" data-pb-stage="location" aria-hidden="true"></div>
+        </div>
+<!-- animated road: car, truck, scooter and cycle
+             EDIT: replace each dummy image URL below with your own.
+             If a URL fails to load, a built-in placeholder is shown instead. -->
+        
+    </section>
+
+    <!-- =============== 2. LOCATION FINDER + USA MAP =============== -->
+    <section class="lc-sec lc-finder" id="lc-finder" aria-labelledby="finder-title">
+        <div class="lc-wrap">
+            <header class="lc-head lc-reveal">
+                <span class="lc-eyebrow">Find a facility</span>
+                <h2 id="finder-title">Pick a city on the <span class="lc-gradient">map</span></h2>
+                <p class="lc-lead">Select a pin or choose from the list to see hours, capacity and the vehicles each facility accepts.</p>
+            </header>
+
+            <div class="lc-finder-grid">
+                <aside class="lc-list-panel lc-reveal">
+                    <div class="lc-list-tools">
+                        <label class="lc-field lc-field-sm">
+                            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                            <input type="text" id="lc-filter" placeholder="Search city or state" aria-label="Search city or state">
+                        </label>
+                        <div class="lc-vchips" id="lc-vchips" role="group" aria-label="Filter by vehicle"></div>
+                    </div>
+                    <ul class="lc-list" id="lc-list"></ul>
+                    <p class="lc-empty" id="lc-empty" hidden>No facility matches that search yet. Try another city or vehicle.</p>
+                </aside>
+
+                <div class="lc-map-panel lc-reveal lc-reveal-zoom" style="--d:.1s">
+                    <div class="lc-map" id="lc-map">
+                        <canvas id="lc-canvas" aria-hidden="true"></canvas>
+                        <div class="lc-pins" id="lc-pins"></div>
+                    </div>
+
+                    <article class="lc-detail" id="lc-detail" aria-live="polite"></article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== 3. FEATURED FACILITIES =============== -->
+    <section class="lc-sec lc-featured" aria-labelledby="featured-title">
+        <div class="lc-bg-glow" aria-hidden="true"></div>
+        <div class="lc-wrap">
+            <header class="lc-head lc-reveal">
+                <span class="lc-eyebrow">Featured facilities</span>
+                <h2 id="featured-title">Our busiest <span class="lc-gradient">American hubs</span></h2>
+                <p class="lc-lead">Covered, gated and staffed. Filter by the vehicle you need to park.</p>
+            </header>
+
+            <div class="lc-tabs lc-reveal" id="lc-ftabs" role="group" aria-label="Filter facilities by vehicle type">
+                <button type="button" class="lc-tab active" data-f="all"><i class="fa-solid fa-layer-group"></i> All</button>
+                <button type="button" class="lc-tab" data-f="light"><i class="fa-solid fa-bicycle"></i> Cycles &amp; bikes</button>
+                <button type="button" class="lc-tab" data-f="car"><i class="fa-solid fa-car-side"></i> Cars</button>
+                <button type="button" class="lc-tab" data-f="heavy"><i class="fa-solid fa-truck"></i> Vans &amp; trucks</button>
+            </div>
+
+            <div class="lc-cards" id="lc-cards"></div>
+        </div>
+    </section>
+
+    <!-- =============== 4. SPACE FOR EVERY VEHICLE =============== -->
+    <section class="lc-sec lc-vehicles" aria-labelledby="veh-title">
+        <div class="lc-wrap">
+            <header class="lc-head lc-reveal">
+                <span class="lc-eyebrow">Every type of vehicle</span>
+                <h2 id="veh-title">Bays sized for <span class="lc-gradient">whatever you drive</span></h2>
+                <p class="lc-lead">Explore the available bay types, dimensions and parking options for your vehicle.</p>
+            </header>
+
+            <div class="lc-acc lc-reveal" id="lc-acc">
+                <button type="button" class="lc-pan active" aria-expanded="true">
+                    <img data-photo="veh-cycle" alt="Bicycles parked in a secure bay">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-bicycle"></i></span>
+                    <span class="lc-pan-tag">Cycle</span>
+                    <span class="lc-pan-body">
+                        <strong>Cycle racks</strong>
+                        <em>Locked racks &middot; 6 ft &times; 2 ft</em>
+                        <span class="lc-pan-price">From $9<small>/mo</small></span>
+                    </span>
+                </button>
+                <button type="button" class="lc-pan" aria-expanded="false">
+                    <img data-photo="veh-scooter" alt="Scooters parked in a covered bay">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-bolt"></i></span>
+                    <span class="lc-pan-tag">Scooter</span>
+                    <span class="lc-pan-body">
+                        <strong>Scooter bays</strong>
+                        <em>Charging ready &middot; 6 ft &times; 3 ft</em>
+                        <span class="lc-pan-price">From $15<small>/mo</small></span>
+                    </span>
+                </button>
+                <button type="button" class="lc-pan" aria-expanded="false">
+                    <img data-photo="veh-bike" alt="Motorcycles parked in a secure bay">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-motorcycle"></i></span>
+                    <span class="lc-pan-tag">Bike</span>
+                    <span class="lc-pan-body">
+                        <strong>Motorcycle bays</strong>
+                        <em>Wheel-lock anchors &middot; 8 ft &times; 3.5 ft</em>
+                        <span class="lc-pan-price">From $25<small>/mo</small></span>
+                    </span>
+                </button>
+                <button type="button" class="lc-pan" aria-expanded="false">
+                    <img data-photo="veh-car" alt="Cars parked in a covered garage">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-car-side"></i></span>
+                    <span class="lc-pan-tag">Car</span>
+                    <span class="lc-pan-body">
+                        <strong>Car stalls</strong>
+                        <em>Covered or open &middot; 18 ft &times; 9 ft</em>
+                        <span class="lc-pan-price">From $79<small>/mo</small></span>
+                    </span>
+                </button>
+                <button type="button" class="lc-pan" aria-expanded="false">
+                    <img data-photo="veh-van" alt="Delivery vans parked in a lot">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-van-shuttle"></i></span>
+                    <span class="lc-pan-tag">Van</span>
+                    <span class="lc-pan-body">
+                        <strong>Van &amp; SUV bays</strong>
+                        <em>High clearance &middot; 22 ft &times; 10 ft</em>
+                        <span class="lc-pan-price">From $119<small>/mo</small></span>
+                    </span>
+                </button>
+                <button type="button" class="lc-pan" aria-expanded="false">
+                    <img data-photo="veh-truck" alt="Trucks parked in a depot">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-truck"></i></span>
+                    <span class="lc-pan-tag">Truck</span>
+                    <span class="lc-pan-body">
+                        <strong>Truck bays</strong>
+                        <em>Wide turning yard &middot; 30 ft &times; 12 ft</em>
+                        <span class="lc-pan-price">From $189<small>/mo</small></span>
+                    </span>
+                </button>
+                <button type="button" class="lc-pan" aria-expanded="false">
+                    <img data-photo="veh-lorry" alt="Lorries parked in a freight yard">
+                    <span class="lc-pan-shade"></span>
+                    <span class="lc-pan-ico"><i class="fa-solid fa-truck-moving"></i></span>
+                    <span class="lc-pan-tag">Lorry</span>
+                    <span class="lc-pan-body">
+                        <strong>Lorry &amp; trailer yard</strong>
+                        <em>Heavy-duty surface &middot; 55 ft &times; 14 ft</em>
+                        <span class="lc-pan-price">From $269<small>/mo</small></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== 5. AMENITIES + STATS =============== -->
+    <section class="lc-sec lc-amen" aria-labelledby="amen-title">
+        <div class="lc-amen-bg" aria-hidden="true">
+            <img data-photo="lc-amenities" alt="">
+            <span class="lc-amen-shade"></span>
+        </div>
+
+        <div class="lc-wrap">
+            <header class="lc-head lc-head-light lc-reveal">
+                <span class="lc-eyebrow">Built for peace of mind</span>
+                <h2 id="amen-title">Every location includes <span class="lc-gradient">the essentials</span></h2>
+                <p class="lc-lead">Facility features vary by location. Check available bays, access hours and services before booking.</p>
+            </header>
+
+            <div class="lc-amen-grid">
+                <article class="lc-am lc-reveal" style="--d:.05s">
+                    <span class="lc-am-ico"><i class="fa-solid fa-video"></i></span>
+                    <h3>24/7 Cctv</h3>
+                    <p>HD cameras cover every lane and bay, recorded and reviewed around the clock.</p>
+                </article>
+                <article class="lc-am lc-reveal" style="--d:.12s">
+                    <span class="lc-am-ico"><i class="fa-solid fa-lock"></i></span>
+                    <h3>Gated access</h3>
+                    <p>Plate recognition and keypad entry keep only registered vehicles inside.</p>
+                </article>
+                <article class="lc-am lc-reveal" style="--d:.19s">
+                    <span class="lc-am-ico"><i class="fa-solid fa-charging-station"></i></span>
+                    <h3>EV charging</h3>
+                    <p>Level 2 chargers at select bays for cars, scooters and e-bikes.</p>
+                </article>
+                <article class="lc-am lc-reveal" style="--d:.26s">
+                    <span class="lc-am-ico"><i class="fa-solid fa-umbrella"></i></span>
+                    <h3>Covered &amp; indoor</h3>
+                    <p>Shelter from sun, hail and snow, with climate-controlled storage on request.</p>
+                </article>
+                <article class="lc-am lc-reveal" style="--d:.33s">
+                    <span class="lc-am-ico"><i class="fa-solid fa-user-shield"></i></span>
+                    <h3>On-site staff</h3>
+                    <p>Friendly attendants during the day and patrols through the night.</p>
+                </article>
+                <article class="lc-am lc-reveal" style="--d:.4s">
+                    <span class="lc-am-ico"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                    <h3>Book from your phone</h3>
+                    <p>Reserve, extend and download receipts from your SPOTLY dashboard.</p>
+                </article>
+            </div>
+
+            <ul class="lc-stats lc-reveal">
+                <li><strong data-count="52">0</strong><span>Facilities</span></li>
+                <li><strong data-count="28">0</strong><span>US states</span></li>
+                <li><strong data-count="14800" data-suffix="+">0</strong><span>Secure bays</span></li>
+                <li><strong data-count="49" data-dec="1" data-suffix="/5">0</strong><span>Customer rating</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- =============== 6. HOW IT WORKS =============== -->
+    <section class="lc-sec lc-steps" aria-labelledby="steps-title">
+        <div class="lc-wrap">
+            <header class="lc-head lc-reveal">
+                <span class="lc-eyebrow">Park in four steps</span>
+                <h2 id="steps-title">From search to <span class="lc-gradient">secure bay</span></h2>
+                <p class="lc-lead">Reserve online in about two minutes. No paperwork, no waiting at the gate.</p>
+            </header>
+
+            <ol class="lc-timeline" id="lc-timeline">
+                <li class="lc-step lc-reveal" style="--d:.05s">
+                    <span class="lc-step-no">01</span>
+                    <span class="lc-step-ico"><i class="fa-solid fa-map-location-dot"></i></span>
+                    <h3>Choose a location</h3>
+                    <p>Search by city or ZIP code and compare nearby facilities.</p>
+                </li>
+                <li class="lc-step lc-reveal" style="--d:.15s">
+                    <span class="lc-step-no">02</span>
+                    <span class="lc-step-ico"><i class="fa-solid fa-car-side"></i></span>
+                    <h3>Pick your vehicle</h3>
+                    <p>From cycles to lorries, we match you with a correctly sized bay.</p>
+                </li>
+                <li class="lc-step lc-reveal" style="--d:.25s">
+                    <span class="lc-step-no">03</span>
+                    <span class="lc-step-ico"><i class="fa-solid fa-calendar-check"></i></span>
+                    <h3>Reserve &amp; pay</h3>
+                    <p>Daily, weekly or monthly. Pay securely and get an instant pass.</p>
+                </li>
+                <li class="lc-step lc-reveal" style="--d:.35s">
+                    <span class="lc-step-no">04</span>
+                    <span class="lc-step-ico"><i class="fa-solid fa-key"></i></span>
+                    <h3>Drive in</h3>
+                    <p>Your plate is recognised at the gate and your bay is waiting.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- =============== 7. CTA =============== -->
+    <section class="lc-sec lc-cta-sec" aria-labelledby="cta-title">
+        <div class="lc-wrap">
+            <div class="lc-cta lc-reveal lc-reveal-zoom">
+                <img class="lc-cta-img" data-photo="lc-cta" alt="" aria-hidden="true">
+                <span class="lc-cta-shade" aria-hidden="true"></span>
+                <span class="lc-cta-glow" aria-hidden="true"></span>
+
+                <div class="lc-cta-copy">
+                    <span class="lc-eyebrow">Don't see your city?</span>
+                    <h2 id="cta-title">We're opening new <span class="lc-gradient">US locations</span> every month</h2>
+                    <p>Tell us where you need parking or storage and we'll reach out the moment a facility opens near you.</p>
+                </div>
+
+                <form class="lc-cta-form" action="contact.html" method="get">
+                    <label class="lc-field">
+                        <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>
+                        <input type="text" name="zip" placeholder="Enter your ZIP code" inputmode="numeric" aria-label="ZIP code">
+                    </label>
+                    <button type="submit" class="lc-btn lc-btn-primary">Notify Me <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    <a href="contact.html" class="lc-btn lc-btn-ghost">Talk to Us</a>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
